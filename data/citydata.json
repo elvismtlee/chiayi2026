@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-29T05:24:24.822659",
+  "updated_at": "2026-11-29T14:57:56.548145",
   "aqi_realtime": [
     {
       "station": "嘉義市（Open-Meteo 模型）",
-      "aqi": 37,
-      "pm25": 26.3,
-      "pm10": 35.5,
-      "o3": 92.0,
-      "no2": 18.1,
-      "status": "良好",
+      "aqi": 58,
+      "pm25": 38.5,
+      "pm10": 43.2,
+      "o3": 0.0,
+      "no2": 69.2,
+      "status": "普通",
       "pollutant": "PM2.5",
-      "time": "2026-11-29T13:00",
+      "time": "2026-11-29T22:00",
       "source": "Open-Meteo"
     }
   ],
@@ -31,47 +31,61 @@
       "mag": 5.3
     }
   ],
-  "weather": [],
+  "weather": [
+    {
+      "station": "嘉義市（Open-Meteo）",
+      "temp": "19.6",
+      "apparent_temp": "20.5",
+      "humidity": "75",
+      "rainfall": "0.0",
+      "wind_speed": "4.7",
+      "wind_dir": "118",
+      "cloud": "100",
+      "weather": "陰天",
+      "time": "2026-11-29 22:45",
+      "source": "Open-Meteo"
+    }
+  ],
   "announcements": [
     {
-      "title": "嘉市選前之夜11月27日登場 周邊實施交通管制、市區公車配合調整停靠 - 嘉義市政府全球資訊網",
-      "date": "Thu, 26 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oTk5WdmU3eEc5empvdHBOWG9vbWN0WFZ1SkwzTVVBT1hXUHp6MGFyYUdoZ3l2NVBESFZFNXJxT2hVa3VwbGc1YnpWTWVhdkRhSlU3Ukx0blpxaEEwYXdWY2ZsdEpjcjY0TE1OV1NNczRZNHZVWnc?oc=5",
-      "desc": "",
-      "source": "Google新聞"
-    },
-    {
-      "title": "嘉義市政府衛生局《代謝亮燈．快問醫生》代謝五燈獎-海選篇 - 嘉義市政府衛生局",
+      "title": "兒童發展篩檢及聯合評估服務 - 嘉義市政府衛生局",
       "date": "Fri, 27 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2R1bFR6a0hjZ0dZcy1ZNF9LbmxycjYtY1RUNGJSa1k1Y2gzR2QyZzdUTTNUalNNX29mM0VSY0F0T08zVjU2MS1najdER1czM0xpT3lNZkhEMTdYdl9pZmRzVFJUVklDYjdoMkZQLThCUlNDZmZ1X09neUNFUjNEejlfM3k?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LREQtbFo2dXhCYTVEWU51MFE5VnJWbjJWMGQ5ZHJCNnRLZE9ack1oc3NOOWNNRnA2NXBieTFEb3lUSlU2eGhvLV83cUdLeHZnb085cWt1aw?oc=5",
       "desc": "",
       "source": "Google新聞"
     },
     {
-      "title": "嘉義市議員當選名單！顏翎熹連任、柯莉絲汀敗選開票結果速看| 生活 - NOWnews今日新聞",
-      "date": "Sat, 28 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1kdndUU0d0bUVFZzVfeHRKMElXcXBBZVp6S0FzMnFVbGxrejdvUE9YUlNqbzl1UGdUSjk1MXdnSnlSenI1cjdFWXFIdWE?oc=5",
+      "title": "嘉義市築夢舞鬥會登場 黃敏惠：以街舞陪伴青少年遠離毒品與詐騙 - 墨新聞-MORE News",
+      "date": "Sun, 29 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41c1ZGbldnTndMazFmWk0tMlJ2TVdkOTNPSVVBV1Y1M3NxYUs1Z2dNMGMybGkyUW5GVGpxZ19mZEREQQ?oc=5",
       "desc": "",
       "source": "Google新聞"
     },
     {
-      "title": "升級內容開發夥伴！嘉市雙軌進2026 TCCF與金馬創投會議 - 中央社 CNA",
-      "date": "Fri, 27 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPSWFmUEtpTXRGNGdRUU5Hc0FUVTU5b0l6bVp3NnNlLVRrVFRDVEhYcTI2RVZVOVhuZnJWMFVmNmhQM05PNl90U2tTOE5aLUNNQkxOVjFR?oc=5",
+      "title": "青年科技力走進嘉義市！RoboYouth大手牽小手 陪伴學童探索機器人世界 - 嘉義市政府全球資訊網",
+      "date": "Sun, 29 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5INm12MFpWZGVkYVkyQjhwaElhX3A5bmNVcFZOX0syLWpmWDJYaTNfNUEzXzJaeWduTHg0UmxQbklyTDVJRXZSbXUxSnJHZjl3OXczUlFmdFctR0dFMkVnWXcxMjc1M2s0NE5TY24yMnhsQVRBaFE?oc=5",
       "desc": "",
       "source": "Google新聞"
     },
     {
-      "title": "九合一選舉開票結果縣市長完整當選名單| 政治 - 中央社 CNA",
-      "date": "Sat, 28 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GdkZ5YTVLT2tHLXR3amp1ckdUN2R6V21KTVlmUjJjaWduWlZxT2t3VmpneHZQT2JWVUZ5V0ltTU4xS0pNVENQc0EwdjZVaTZ6a3NqRkhkQkRrNl9fUmNF?oc=5",
+      "title": "綠營王美惠成功翻盤嘉義市！車掃謝票喊「先安人心拚施政」 - 中時新聞網",
+      "date": "Sun, 29 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oV2lzMUV6MEFtU3Q2X2w3dHhndE1xcUdaQk5JVVFMLWN5b0ZZY1k5UHByNWw1WWYtT210WUUyUlZCMDhqZVRWemsxaXVxN2U4alRvME1pOEhtUmZYZ2ZUV3RLSEROQ25LZ2p5M2Fn?oc=5",
       "desc": "",
       "source": "Google新聞"
     },
     {
-      "title": "嘉義市政府設立獎項支持影視創作 2026 TCCF與金馬創投會議 - 蕃新聞",
-      "date": "Fri, 27 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93T2pia2NZa3VYekNwSFlmME1DZ2RlWjhDTV9uM0RBeHB0LVYxVVdpNTlhTldaN2RxZEZnN1g1UEU2T3JQNXExdVh6Tml0cDJsTmc?oc=5",
+      "title": "嘉義市推廣鄒族文化 餐食分享活動舉行 - 蕃新聞",
+      "date": "Sun, 29 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aWVVrRk9MSy05SzY3alFEMzdZczNsdGJZS3dfUFRTZ1M3SElPUWxJektjeTIyNk9XdS1YQjZjOUZaRUVxWDR3RDlpNFRYMEdoOWc?oc=5",
+      "desc": "",
+      "source": "Google新聞"
+    },
+    {
+      "title": "阿里山、故宮輸了！嘉義最強景點冠軍吸1056萬人，遊客讚物美價廉、 值得再訪 - Storm.mg",
+      "date": "Sun, 29 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFLVI3YWRoZHpQZE9KTmIxZW5GSW05b3J0NmRzdW5vdmVZMmhDM05VaVFoVmFMSl83VHRWa1dialdJdm9Rb05lcHB0NzFnNTB1?oc=5",
       "desc": "",
       "source": "Google新聞"
     }
@@ -120,16 +134,16 @@
       "source": "Google新聞"
     },
     {
-      "title": "200億打造新都心 嘉義縣擴大縣治第一標重劃工程動土 - 新唐人亞太電視台",
-      "date": "Tue, 06 Oct 2026",
-      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOSFBqSUYyMVU1SmdfN3JKa0ZpeVpBemxMbDd0WmI3U3BramdHaDFnR0NqOFhJQWtjZHRuTXlUb3B2cUxTOGxPWm1jY2lfQTdhSmU1U2ZNaG5RTVpJVWpweVlpbmdXR0ZmUjByaUZ1TUZ2TjVRbldUQ2U2ME5ndDVSNnZEb1RrMjgtVG50REg5ckZ5WnEtVWZZZEVSU1VBWmhRVjdwSzY0SUxFeXd6S3VUVGdMUXp5SFh1STViTUEwakpNakpZdDF5MW9KV3hpNVYtU2ZjN0tKMjVOWU1hN3pGZEJOOGNxUGNYc2Q5MXFpN1RxZGJYeUxPMnZseGtXa1BkTjE4YUNldmNqMmNFWERrM0xrY1ZYQzY5MHh2RzVHc0pzaUpOWFNmMnRKeTZ6X2xTMHRhaGl3cTNsV2pWUzR0UUNlaGpvMFpMR2tBemJZNFBWUGVVa19yMTctU1BaSENpN00wLWkyTW5ualJJTkUwdmV1YUlPZw?oc=5",
+      "title": "邀水利署、國土署考察嘉義市 王美惠：持續完善排水、 防災及基礎建設 - 匯流新聞網",
+      "date": "Tue, 22 Sep 2026",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9haER3el9hQjl2b0JPVndEN19QbmhWNlloT0VHTFhJQWRveWZZWHlhTDhYT1hpczluM3pOWkVKajdFT1l4WjlwOHBn?oc=5",
       "org": "新聞資訊",
       "source": "Google新聞"
     },
     {
-      "title": "邀水利署、國土署考察嘉義市 王美惠：持續完善排水、 防災及基礎建設 - 匯流新聞網",
-      "date": "Tue, 22 Sep 2026",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9haER3el9hQjl2b0JPVndEN19QbmhWNlloT0VHTFhJQWRveWZZWHlhTDhYT1hpczluM3pOWkVKajdFT1l4WjlwOHBn?oc=5",
+      "title": "200億打造新都心 嘉義縣擴大縣治第一標重劃工程動土 - 新唐人亞太電視台",
+      "date": "Tue, 06 Oct 2026",
+      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOSFBqSUYyMVU1SmdfN3JKa0ZpeVpBemxMbDd0WmI3U3BramdHaDFnR0NqOFhJQWtjZHRuTXlUb3B2cUxTOGxPWm1jY2lfQTdhSmU1U2ZNaG5RTVpJVWpweVlpbmdXR0ZmUjByaUZ1TUZ2TjVRbldUQ2U2ME5ndDVSNnZEb1RrMjgtVG50REg5ckZ5WnEtVWZZZEVSU1VBWmhRVjdwSzY0SUxFeXd6S3VUVGdMUXp5SFh1STViTUEwakpNakpZdDF5MW9KV3hpNVYtU2ZjN0tKMjVOWU1hN3pGZEJOOGNxUGNYc2Q5MXFpN1RxZGJYeUxPMnZseGtXa1BkTjE4YUNldmNqMmNFWERrM0xrY1ZYQzY5MHh2RzVHc0pzaUpOWFNmMnRKeTZ6X2xTMHRhaGl3cTNsV2pWUzR0UUNlaGpvMFpMR2tBemJZNFBWUGVVa19yMTctU1BaSENpN00wLWkyTW5ualJJTkUwdmV1YUlPZw?oc=5",
       "org": "新聞資訊",
       "source": "Google新聞"
     }
@@ -139,7 +153,30 @@
     "enterovirus": [],
     "updated": "2026-11-29"
   },
-  "fire": {},
+  "fire": {
+    "chiayi_datasets": [
+      {
+        "title": "",
+        "date": ""
+      },
+      {
+        "title": "",
+        "date": ""
+      },
+      {
+        "title": "",
+        "date": ""
+      },
+      {
+        "title": "",
+        "date": ""
+      },
+      {
+        "title": "",
+        "date": ""
+      }
+    ]
+  },
   "population": [],
   "bus": [
     {
@@ -216,7 +253,7 @@
       "lat": 23.481634,
       "lng": 120.453745,
       "total": 45,
-      "available": 20,
+      "available": 11,
       "addr": "中山路199號(對面)"
     },
     {
@@ -225,7 +262,7 @@
       "lat": 23.482012,
       "lng": 120.457342,
       "total": 22,
-      "available": 9,
+      "available": 5,
       "addr": "中山路98號(前)"
     },
     {
@@ -234,7 +271,7 @@
       "lat": 23.482663,
       "lng": 120.462988,
       "total": 25,
-      "available": 15,
+      "available": 0,
       "addr": "中山路2號(前)"
     },
     {
@@ -243,7 +280,7 @@
       "lat": 23.478707,
       "lng": 120.462594,
       "total": 38,
-      "available": 8,
+      "available": 4,
       "addr": "啟明路122號(前)"
     },
     {
@@ -252,7 +289,7 @@
       "lat": 23.477031,
       "lng": 120.465573,
       "total": 34,
-      "available": 12,
+      "available": 16,
       "addr": "大雅路二段738號(前)"
     },
     {
@@ -261,7 +298,7 @@
       "lat": 23.4798596,
       "lng": 120.4488291,
       "total": 20,
-      "available": 8,
+      "available": 9,
       "addr": "中山路306號"
     },
     {
@@ -279,7 +316,7 @@
       "lat": 23.47917,
       "lng": 120.44186,
       "total": 99,
-      "available": 62,
+      "available": 9,
       "addr": "中山路524號"
     },
     {
@@ -288,7 +325,7 @@
       "lat": 23.47877,
       "lng": 120.44089,
       "total": 42,
-      "available": 30,
+      "available": 8,
       "addr": "中山路528號"
     },
     {
@@ -297,7 +334,7 @@
       "lat": 23.47283,
       "lng": 120.44029,
       "total": 5,
-      "available": 4,
+      "available": 2,
       "addr": "垂楊路575號"
     },
     {
@@ -306,7 +343,7 @@
       "lat": 23.47336,
       "lng": 120.44604,
       "total": 14,
-      "available": 8,
+      "available": 11,
       "addr": "垂楊路351號"
     },
     {
@@ -315,7 +352,7 @@
       "lat": 23.4738724,
       "lng": 120.4493073,
       "total": 20,
-      "available": 15,
+      "available": 1,
       "addr": "垂楊路434號"
     },
     {
@@ -324,7 +361,7 @@
       "lat": 23.47918,
       "lng": 120.43182,
       "total": 15,
-      "available": 2,
+      "available": 6,
       "addr": "北港路278號"
     },
     {
@@ -333,7 +370,7 @@
       "lat": 23.486138,
       "lng": 120.453829,
       "total": 20,
-      "available": 3,
+      "available": 5,
       "addr": "忠孝路284號(旁)"
     },
     {
@@ -342,7 +379,7 @@
       "lat": 23.48091,
       "lng": 120.43012,
       "total": 20,
-      "available": 7,
+      "available": 10,
       "addr": "北港路312號東側"
     },
     {
@@ -351,7 +388,7 @@
       "lat": 23.48465,
       "lng": 120.43354,
       "total": 14,
-      "available": 5,
+      "available": 3,
       "addr": "友愛興達路口"
     },
     {
@@ -360,7 +397,7 @@
       "lat": 23.48931,
       "lng": 120.4361,
       "total": 15,
-      "available": 6,
+      "available": 4,
       "addr": "自由路298號"
     },
     {
@@ -369,7 +406,7 @@
       "lat": 23.49265,
       "lng": 120.43191,
       "total": 15,
-      "available": 1,
+      "available": 5,
       "addr": "自由路492號"
     },
     {
@@ -378,7 +415,7 @@
       "lat": 23.478941,
       "lng": 120.437805,
       "total": 23,
-      "available": 10,
+      "available": 11,
       "addr": "博愛路二段281號"
     },
     {
@@ -387,10 +424,10 @@
       "lat": 23.47165,
       "lng": 120.43119,
       "total": 15,
-      "available": 6,
+      "available": 3,
       "addr": "博愛路二段461號"
     }
   ],
   "water": [],
-  "fetch_seconds": 203.4
+  "fetch_seconds": 87.9
 }
