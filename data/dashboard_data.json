@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-11-29T14:59:24.484787",
+  "updated_at": "2026-11-29T23:45:06.923199",
   "news": [
+    {
+      "headline": "預售屋已付定金，現在想取消，可以嗎？",
+      "source": "嘉義市政府/地政處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=958872",
+      "date": "2026/11/30",
+      "query": "市府新聞"
+    },
     {
       "headline": "舞靠實力，拒毒更有力！嘉市府攜手築夢者舞鬥會以熱血舞步守護青少年成長",
       "source": "嘉義市政府/警察局/觀光新聞處",
@@ -75,13 +82,6 @@
       "headline": "從取景地升級內容開發夥伴！嘉義市政府雙軌並進「2026TCCF」與「金馬創投會議」",
       "source": "嘉義市政府/文化局/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960076",
-      "date": "2026/11/27",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "區段徵收抵價地怎麼分配?原則一次看懂!",
-      "source": "嘉義市政府/地政處/地用及重劃科",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=959873",
       "date": "2026/11/27",
       "query": "市府新聞"
     }
@@ -202,7 +202,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-11-29T14:57:42.289323",
+    "updated_at": "2026-11-29T23:42:35.697256",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
