@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-11-29T23:45:06.923199",
+  "updated_at": "2026-11-30T05:57:40.910419",
   "news": [
+    {
+      "headline": "超人力霸王60週年巡迴最終站在嘉義兩場滿座為童年英雄喝采",
+      "source": "嘉義市政府/文化局/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960304",
+      "date": "2026/11/30",
+      "query": "市府新聞"
+    },
     {
       "headline": "預售屋已付定金，現在想取消，可以嗎？",
       "source": "嘉義市政府/地政處",
@@ -75,13 +82,6 @@
       "headline": "千錘百鍊終迎榮耀！嘉市特搜通過NAP國家認證瓜地馬拉、波蘭教官跨國交流見證實力",
       "source": "嘉義市政府/消防局",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960079",
-      "date": "2026/11/27",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "從取景地升級內容開發夥伴！嘉義市政府雙軌並進「2026TCCF」與「金馬創投會議」",
-      "source": "嘉義市政府/文化局/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960076",
       "date": "2026/11/27",
       "query": "市府新聞"
     }
@@ -202,7 +202,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-11-29T23:42:35.697256",
+    "updated_at": "2026-11-30T05:55:13.395215",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
