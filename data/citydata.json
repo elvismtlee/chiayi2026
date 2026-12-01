@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-30T18:11:18.284048",
+  "updated_at": "2026-12-01T13:57:26.366816",
   "aqi_realtime": [
     {
       "station": "嘉義市（Open-Meteo 模型）",
-      "aqi": 44,
-      "pm25": 31.5,
-      "pm10": 38.0,
-      "o3": 23.0,
-      "no2": 52.3,
+      "aqi": 43,
+      "pm25": 31.0,
+      "pm10": 36.3,
+      "o3": 0.0,
+      "no2": 80.2,
       "status": "良好",
       "pollutant": "PM2.5",
-      "time": "2026-12-01T02:00",
+      "time": "2026-12-01T21:00",
       "source": "Open-Meteo"
     }
   ],
@@ -31,22 +31,36 @@
       "mag": 5.3
     }
   ],
-  "weather": [
-    {
-      "station": "嘉義市（Open-Meteo）",
-      "temp": "17.2",
-      "apparent_temp": "17.5",
-      "humidity": "75",
-      "rainfall": "0.0",
-      "wind_speed": "4.1",
-      "wind_dir": "90",
-      "cloud": "65",
-      "weather": "多雲",
-      "time": "2026-12-01 02:00",
-      "source": "Open-Meteo"
-    }
-  ],
+  "weather": [],
   "announcements": [
+    {
+      "title": "大溪厝水環境教育園區環境教育種子講師培訓．深化淨零能量 - 嘉義市政府全球資訊網",
+      "date": "Tue, 01 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uVUJZZDI3Uk1tQnkxZ1NMRUR4Ul8wRGZVTExsOERudWNSWGV0X19zaUI5N1ZWYkNFU3pZQ2ljNkJib0dKSk50OTFVYWxLWDYtZHJMclBWMmtoYzN5WS1QSURETEwxdWJkQ1BEZnVpbm5WNm9ZTkE?oc=5",
+      "desc": "",
+      "source": "Google新聞"
+    },
+    {
+      "title": "嘉義市健康飲食拿全國雙獎 黃敏惠：讓健康從知道變做到 - 墨新聞-MORE News",
+      "date": "Tue, 01 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9RYjJORU9CMGwxY1VCczdtdVhrQ3c5MEtpaWJDbnVwRkRIdEExWERDWmVOeE1iZFM0UWd4dGJicEFtUQ?oc=5",
+      "desc": "",
+      "source": "Google新聞"
+    },
+    {
+      "title": "嘉義市國際管樂節獲文化部補助 行銷台灣文化魅力|藝文臺灣 - 僑新聞",
+      "date": "Tue, 01 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSVEwYV9CX1VUZFYtN190UFNNbEtDY0FUYTdtRkJoQWN4OVBjUFV4YWpDNnhvLUMtYlAwOThhaXF0MEdyUDVuWGxBTQ?oc=5",
+      "desc": "",
+      "source": "Google新聞"
+    },
+    {
+      "title": "嘉義市花海生活節萌貓黃阿瑪魅力席捲花田- 政府消息新聞 - PChome Online 新聞",
+      "date": "Tue, 01 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemVyemh3d0dEbEhpRDFheGV2X0ZTSGpfWUJodG11ODBvQWYzaXhubWFDMGtmMUdUbWRZMjhKS1pHa0RxTlp0Tl9GeHh6TzZ2elBnalRPMVBEZ3ZFckFZb0dyWFVSZTJUMTl4N0VkUldrQzdpM2ZlQjc5MkQ4azNINFU2ZXg?oc=5",
+      "desc": "",
+      "source": "Google新聞"
+    },
     {
       "title": "兒童發展篩檢及聯合評估服務 - 嘉義市政府衛生局",
       "date": "Fri, 27 Nov 2026",
@@ -55,37 +69,9 @@
       "source": "Google新聞"
     },
     {
-      "title": "被視為藍營嘉義市補選最強棒 黃敏惠：無論在哪都會為地方打拚 - 中天新聞網",
-      "date": "Mon, 30 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Yc21kMHFtbkU5MVpiNGxwX3YwNF9KS013NW0tbndxUl82UGd5cldKQnZUWGFnRGxGUWV5WWhyT1hnZWVKYVRjZzRVQzVzQnNVRXBj?oc=5",
-      "desc": "",
-      "source": "Google新聞"
-    },
-    {
-      "title": "嘉義市國際管樂節結合TAIWANder文化品牌行銷臺灣文化魅力 - 中央社 CNA",
-      "date": "Mon, 30 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kX2laX2s1Y1lJcVQ3cE9Wd1VLOW9IenlZaXkzcEExM2MyZDltNElYQl9jVlNOLUNGY1RGTjZGaHpGY1FNQVMxNDgzanZTczZIdmM5UVVR?oc=5",
-      "desc": "",
-      "source": "Google新聞"
-    },
-    {
-      "title": "嘉義市花海生活節週末登場 萌貓黃阿瑪魅力席捲28公頃花田 - 自由時報",
-      "date": "Mon, 30 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QLTVLVFRGdEI5UjM5ZmJuQXM2VUVvQ1ZGMHNsQW5VZGxILURkQl9KR3h4cl9LUDNSb1llUXlzRTdoYVdaQ3pkMnFwTmwzY1lwc1RfUmk3ZFRTcWUxV1lNMnV2bURlVjVpQWtjV9IBckFVX3lxTE41Q2VDdUtid1VRUlR5LUYwNWs4RFRWalhyeHFncTExZTJZYmpQT2p3MERsUW54X29xbFVzR0liSXVubDZ6bUlLX3lqeHhDaWxDcWJKV1BaQzFOazIxbkJQNGU3aXVoWmpVcGNqN3c2alpiZw?oc=5",
-      "desc": "",
-      "source": "Google新聞"
-    },
-    {
-      "title": "嘉義市花海生活節啟動 12月5日、6日盛會 - 蕃新聞",
-      "date": "Mon, 30 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54c1dCNTlvNkV6ZTc0NjZVeV94NVBTUWRqNzhRLWFmMmc3MF9fWjlVZkR2U0UwWXJrSU4yLS1ZZ2kwR0J3RmdTbzFJLUlmNnZLdFE?oc=5",
-      "desc": "",
-      "source": "Google新聞"
-    },
-    {
-      "title": "嘉市「嘉有大廚」健康飲食三部曲 超過10萬元獎項鼓勵吃出健康 - 嘉義市政府衛生局",
-      "date": "Fri, 27 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YOW53Q0I2cUJ2b3FZYmtRLV9JQmNYWjk5cUZoRWlqc0R4UUFPekZvVjNJcHF6ZGFJMXlpX1BFbGlhR0lDdGZjUjlFQlRzZXZoUkl3SVVraWNWUnNRVndrbVpIZjFYY0ExV0dYVmtoNkFFanNadkRuVkYwZkY?oc=5",
+      "title": "嘉市將營養專業帶進日常勇奪全國雙獎| 青年日報 - LINE TODAY",
+      "date": "Tue, 01 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96cHhpQ2xkdmJIRHZPVUxtQnFuTWZTRG8zN1hsQW1UcE1naWN2bGZ0Mi1vblczTW5oTTRxNUFqbFQ3VmljaWxzYTFWQjBISzNVU3hRQWZn?oc=5",
       "desc": "",
       "source": "Google新聞"
     }
@@ -151,7 +137,7 @@
   "disease": {
     "dengue": [],
     "enterovirus": [],
-    "updated": "2026-11-30"
+    "updated": "2026-12-01"
   },
   "fire": {
     "chiayi_datasets": [
@@ -253,7 +239,7 @@
       "lat": 23.481634,
       "lng": 120.453745,
       "total": 45,
-      "available": 1,
+      "available": 7,
       "addr": "中山路199號(對面)"
     },
     {
@@ -262,7 +248,7 @@
       "lat": 23.482012,
       "lng": 120.457342,
       "total": 22,
-      "available": 4,
+      "available": 1,
       "addr": "中山路98號(前)"
     },
     {
@@ -271,7 +257,7 @@
       "lat": 23.482663,
       "lng": 120.462988,
       "total": 25,
-      "available": 3,
+      "available": 9,
       "addr": "中山路2號(前)"
     },
     {
@@ -289,7 +275,7 @@
       "lat": 23.477031,
       "lng": 120.465573,
       "total": 34,
-      "available": 7,
+      "available": 19,
       "addr": "大雅路二段738號(前)"
     },
     {
@@ -298,7 +284,7 @@
       "lat": 23.4798596,
       "lng": 120.4488291,
       "total": 20,
-      "available": 3,
+      "available": 0,
       "addr": "中山路306號"
     },
     {
@@ -316,7 +302,7 @@
       "lat": 23.47917,
       "lng": 120.44186,
       "total": 99,
-      "available": 56,
+      "available": 77,
       "addr": "中山路524號"
     },
     {
@@ -325,7 +311,7 @@
       "lat": 23.47877,
       "lng": 120.44089,
       "total": 42,
-      "available": 15,
+      "available": 35,
       "addr": "中山路528號"
     },
     {
@@ -334,7 +320,7 @@
       "lat": 23.47283,
       "lng": 120.44029,
       "total": 5,
-      "available": 2,
+      "available": 5,
       "addr": "垂楊路575號"
     },
     {
@@ -343,7 +329,7 @@
       "lat": 23.47336,
       "lng": 120.44604,
       "total": 14,
-      "available": 4,
+      "available": 7,
       "addr": "垂楊路351號"
     },
     {
@@ -352,7 +338,7 @@
       "lat": 23.4738724,
       "lng": 120.4493073,
       "total": 20,
-      "available": 9,
+      "available": 0,
       "addr": "垂楊路434號"
     },
     {
@@ -361,7 +347,7 @@
       "lat": 23.47918,
       "lng": 120.43182,
       "total": 15,
-      "available": 8,
+      "available": 13,
       "addr": "北港路278號"
     },
     {
@@ -379,7 +365,7 @@
       "lat": 23.48091,
       "lng": 120.43012,
       "total": 20,
-      "available": 3,
+      "available": 0,
       "addr": "北港路312號東側"
     },
     {
@@ -388,7 +374,7 @@
       "lat": 23.48465,
       "lng": 120.43354,
       "total": 14,
-      "available": 4,
+      "available": 10,
       "addr": "友愛興達路口"
     },
     {
@@ -397,7 +383,7 @@
       "lat": 23.48931,
       "lng": 120.4361,
       "total": 15,
-      "available": 7,
+      "available": 10,
       "addr": "自由路298號"
     },
     {
@@ -406,7 +392,7 @@
       "lat": 23.49265,
       "lng": 120.43191,
       "total": 15,
-      "available": 7,
+      "available": 11,
       "addr": "自由路492號"
     },
     {
@@ -424,10 +410,10 @@
       "lat": 23.47165,
       "lng": 120.43119,
       "total": 15,
-      "available": 8,
+      "available": 10,
       "addr": "博愛路二段461號"
     }
   ],
   "water": [],
-  "fetch_seconds": 84.3
+  "fetch_seconds": 91.6
 }
