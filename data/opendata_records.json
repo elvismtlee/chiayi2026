@@ -2128,6 +2128,20 @@
     "source_url": "https://data.chiayi.gov.tw/opendata/"
   },
   {
+    "date": "2026/09",
+    "year": "2026",
+    "month": "09",
+    "category": "公共安全",
+    "subcategory": "交通事故",
+    "location": "嘉義市",
+    "count": 638,
+    "deaths": 3,
+    "injuries": 851,
+    "source": "data.chiayi.gov.tw",
+    "title": "道路交通事故（2026/09）",
+    "source_url": "https://data.chiayi.gov.tw/opendata/"
+  },
+  {
     "date": "2026/10",
     "year": "2026",
     "category": "道路路平",
