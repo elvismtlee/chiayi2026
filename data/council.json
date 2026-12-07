@@ -36,43 +36,18 @@
       "source": "council_announce"
     },
     {
-      "date": "2026/10/13",
+      "date": "2026/12/10",
       "type": "議員報到",
       "source": "council_schedule"
     },
     {
-      "date": "2026/10/14",
-      "type": "市長施政報告",
+      "date": "2026/12/11",
+      "type": "各審查委員會聯席會議審查",
       "source": "council_schedule"
     },
     {
-      "date": "2026/10/15",
-      "type": "交通處工作報告",
-      "source": "council_schedule"
-    },
-    {
-      "date": "2026/10/16",
-      "type": "教育處工作報告",
-      "source": "council_schedule"
-    },
-    {
-      "date": "2026/10/19",
-      "type": "工務處工作報告",
-      "source": "council_schedule"
-    },
-    {
-      "date": "2026/10/20",
-      "type": "都發處工作報告",
-      "source": "council_schedule"
-    },
-    {
-      "date": "2026/10/21",
-      "type": "警察局工作報告",
-      "source": "council_schedule"
-    },
-    {
-      "date": "2026/10/22",
-      "type": "文化局工作報告",
+      "date": "2026/12/14",
+      "type": "討論議案",
       "source": "council_schedule"
     }
   ],
@@ -265,5 +240,5 @@
     "李忠曆",
     "王浩"
   ],
-  "updated_at": "2026-12-06T23:51:35.401995"
+  "updated_at": "2026-12-07T05:55:36.263601"
 }
