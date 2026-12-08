@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-07T18:19:43.144385",
+  "updated_at": "2026-12-08T09:36:03.326352",
   "news": [
+    {
+      "headline": "跨域協力守護職安獲肯定！嘉義市政府榮獲勞動部職業安全衛生績效評核「優等」獎",
+      "source": "嘉義市政府/勞青處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961222",
+      "date": "2026/12/08",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "嘉義市橫掃年度民調大獎《經濟日報》幸福指數大調查再獲雙獎肯定",
+      "source": "嘉義市政府/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961215",
+      "date": "2026/12/08",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "諸羅山盃邁入第29屆！258隊齊聚嘉義市樂天桃猿蘇俊璋返鄉代言",
+      "source": "嘉義市政府/教育處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961208",
+      "date": "2026/12/08",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "居家節電換新招機智用電我+1",
+      "source": "嘉義市政府/嘉義市政府環境保護局/綜合計畫科",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961093",
+      "date": "2026/12/08",
+      "query": "市府新聞"
+    },
     {
       "headline": "從一張餐桌，翻轉一座城市！嘉義市食農教育全齡扎根，永續成果獲肯定",
       "source": "嘉義市政府/建設處/農林畜牧科",
@@ -20,13 +48,6 @@
       "source": "嘉義市政府/教育處/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961119",
       "date": "2026/12/07",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "115年地方特考第二日試程續於民生國中登場",
-      "source": "嘉義市政府/人事處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961028",
-      "date": "2026/12/06",
       "query": "市府新聞"
     },
     {
@@ -62,27 +83,6 @@
       "source": "嘉義市政府/文化局/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960973",
       "date": "2026/12/06",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉市全民運勇奪3金3銀3銅市府頒發87萬餘元獎勵金慰勞代表隊",
-      "source": "嘉義市政府/教育處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960972",
-      "date": "2026/12/06",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "「暖居」活化舊城閒置老屋結合青銀共居與創業空間打造友善城市",
-      "source": "嘉義市政府/勞工及青年發展處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960970",
-      "date": "2026/12/06",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉市世界愛滋日演唱會「懂愛、護愛、有愛」用音樂傳遞愛與關懷",
-      "source": "嘉義市政府/衛生局/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960969",
-      "date": "2026/12/05",
       "query": "市府新聞"
     }
   ],
@@ -203,7 +203,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-07T18:17:59.033083",
+    "updated_at": "2026-12-08T09:34:19.925451",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
