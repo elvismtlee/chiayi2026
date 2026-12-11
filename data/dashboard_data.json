@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-10T21:54:51.085678",
+  "updated_at": "2026-12-11T13:28:18.726321",
   "news": [
+    {
+      "headline": "主愛諸羅‧點亮24載傳承之光！嘉義市「2026平安夜踩街報佳音」溫暖登場",
+      "source": "嘉義市政府/民政處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962523",
+      "date": "2026/12/11",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "嘉市玉山國中65週年校慶「65同行、築夢登峰」特色教育展現辦學成果",
+      "source": "嘉義市政府/教育處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961515",
+      "date": "2026/12/11",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "20坪變220坪！黃敏惠市長揭牌北園國中「LIFE－嘉園」圖書館市府挹注近1,100萬打造校園新亮點",
+      "source": "嘉義市政府/教育處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961513",
+      "date": "2026/12/11",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "管樂走入城市！嘉義市國際管樂節街區巡演熱鬧開跑LED廣告車週末巡迴商圈",
+      "source": "嘉義市政府/文化局/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961510",
+      "date": "2026/12/11",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "土地撥用與土地徵收有何不同？",
+      "source": "嘉義市政府/地政處/地用及重劃科",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961336",
+      "date": "2026/12/11",
+      "query": "市府新聞"
+    },
     {
       "headline": "115年長青健行活動租稅常識問答送好禮",
       "source": "嘉義市政府/財政稅務局",
@@ -48,41 +83,6 @@
       "source": "嘉義市政府/工策會/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961318",
       "date": "2026/12/09",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "把救命線留給真正需要的人！嘉義市政府消防局呼籲勿謊報、惡意占用119，最高可罰5萬元",
-      "source": "嘉義市政府/消防局",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961308",
-      "date": "2026/12/09",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "買房最常遇到哪些糾紛？115年第3季「施工瑕疵」居首",
-      "source": "嘉義市政府/地政處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961299",
-      "date": "2026/12/09",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "推動性別平等，嘉義市訂「性別友善廁所指引」",
-      "source": "嘉義市政府/嘉義市政府環境保護局/清潔隊",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960630",
-      "date": "2026/12/09",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "跨域協力守護職安獲肯定！嘉義市政府榮獲勞動部職業安全衛生績效評核「優等」獎",
-      "source": "嘉義市政府/勞青處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961222",
-      "date": "2026/12/08",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉義市橫掃年度民調大獎《經濟日報》幸福指數大調查再獲雙獎肯定",
-      "source": "嘉義市政府/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961215",
-      "date": "2026/12/08",
       "query": "市府新聞"
     }
   ],
@@ -203,7 +203,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-10T21:53:10.487741",
+    "updated_at": "2026-12-11T13:26:19.641221",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
