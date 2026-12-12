@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-11T13:28:18.726321",
+  "updated_at": "2026-12-12T09:09:44.454893",
   "news": [
+    {
+      "headline": "嘉有好店・農情正好嘉義市串聯城市品牌與農村特色開創在地產業新商機",
+      "source": "嘉義市政府/建設處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962574",
+      "date": "2026/12/12",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "《諸羅開城》音樂MV跨國共譜嘉義故事嘉管節孕育音樂人才",
+      "source": "嘉義市政府/文化局/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962573",
+      "date": "2026/12/12",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "「藝彩大同百十傳頌」嘉義市西區大同國小慶祝創校110週年校慶運動會",
+      "source": "嘉義市政府/教育處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962572",
+      "date": "2026/12/12",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "嘉義市長黃敏惠出席南華大學三好教育園區啟用見證星雲大師教育願心傳承",
+      "source": "嘉義市政府/教育處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962571",
+      "date": "2026/12/12",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "嘉義市兩校校慶文雅國小風雨球場跑道啟用、僑平國小實踐低碳永續教育",
+      "source": "嘉義市政府/教育處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962570",
+      "date": "2026/12/12",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "紙餐具「清、分、疊」、回收好便利",
+      "source": "嘉義市政府/西區公所",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961508",
+      "date": "2026/12/12",
+      "query": "市府新聞"
+    },
     {
       "headline": "主愛諸羅‧點亮24載傳承之光！嘉義市「2026平安夜踩街報佳音」溫暖登場",
       "source": "嘉義市政府/民政處/觀光新聞處",
@@ -42,57 +84,15 @@
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961415",
       "date": "2026/12/10",
       "query": "市府新聞"
-    },
-    {
-      "headline": "17年深耕、8年蛻變！《全嘉義起飛》新書發表黃敏惠市長以穩健財政成就嘉義市「就是好生活」",
-      "source": "嘉義市政府/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961413",
-      "date": "2026/12/10",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "饗賓集團公益餐會暖心登場嘉義市弱勢家庭共享幸福時光",
-      "source": "嘉義市政府/社會處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961339",
-      "date": "2026/12/09",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "警民一家親暖心歲末情!嘉義市政府警察局舉辦志工歲末聯誼餐敘感謝無私奉獻",
-      "source": "嘉義市政府/警察局",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961329",
-      "date": "2026/12/09",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "LINE「視訊派對模式」藏洩漏個資危機嘉市警自製實測短片破220萬觀看籲民眾勿輕信假客服引導！",
-      "source": "嘉義市政府/警察局",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961328",
-      "date": "2026/12/09",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "23家海外咖啡品牌齊聚嘉義！2026「開嘉・冬日咖啡城」打造國際咖啡文化盛會",
-      "source": "嘉義市政府/建設處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961321",
-      "date": "2026/12/09",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉義在地好油攜手澎湖特色物產跨域產業合作共創商機",
-      "source": "嘉義市政府/工策會/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961318",
-      "date": "2026/12/09",
-      "query": "市府新聞"
     }
   ],
   "complaint_stats": {
-    "total": 82121,
-    "record_count": 560,
+    "total": 82105,
+    "record_count": 544,
     "category_counts": {
       "公共安全": 41262,
       "交通停車": 7743,
-      "道路路平": 295,
+      "道路路平": 279,
       "環境衛生": 5,
       "行政服務": 6
     },
@@ -107,11 +107,11 @@
         "公有停車場": 38
       },
       "道路路平": {
-        "自來水管線": 19,
-        "電力管線": 64,
-        "道路施工": 8,
-        "電信管線": 15,
-        "市府工程": 17,
+        "自來水管線": 11,
+        "市府工程": 21,
+        "電力管線": 60,
+        "電信管線": 8,
+        "道路施工": 7,
         "橋梁設施": 172
       },
       "環境衛生": {
@@ -127,39 +127,39 @@
         "count": 12
       },
       {
-        "road": "東區嘉義",
-        "count": 10
-      },
-      {
         "road": "西區湖內村里健康二路",
         "count": 4
       },
       {
-        "road": "西區美源村里民生南路",
+        "road": "西區湖內村里健康九路",
         "count": 3
       },
       {
-        "road": "東區長竹村里大雅路二",
+        "road": "東區嘉義",
+        "count": 3
+      },
+      {
+        "road": "東區中山村里忠孝路",
         "count": 2
       },
       {
-        "road": "東區太平村里新生路5",
+        "road": "西區文化村里國華街",
         "count": 2
       },
       {
-        "road": "西區湖內村里健康八街",
+        "road": "西區福全村里博愛路二",
         "count": 2
       },
       {
-        "road": "西區西平村里友忠路1",
+        "road": "西區劉厝村里劉厝路",
         "count": 2
       },
       {
-        "road": "西區福民村里漢口路",
+        "road": "親水公園",
         "count": 2
       },
       {
-        "road": "東區後庄村里林森東路",
+        "road": "蘭潭水庫三信亭附近",
         "count": 2
       }
     ],
@@ -174,7 +174,7 @@
       },
       {
         "category": "道路路平",
-        "count": 295
+        "count": 279
       },
       {
         "category": "行政服務",
@@ -197,13 +197,13 @@
       "2022": 3112,
       "2023": 3318,
       "2024": 3270,
-      "2025": 8898,
-      "2026": 6198,
+      "2025": 8895,
+      "2026": 6185,
       "2027": 2,
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-11T13:26:19.641221",
+    "updated_at": "2026-12-12T09:07:56.510473",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
