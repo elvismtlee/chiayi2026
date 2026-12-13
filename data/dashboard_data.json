@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-13T03:50:19.660031",
+  "updated_at": "2026-12-13T20:52:22.903472",
   "news": [
+    {
+      "headline": "《我們的藍調時光》重返青春畢旅地嘉義市鍾欣凌「初戀抵嘉」與影迷相見",
+      "source": "嘉義市政府/文化局/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962624",
+      "date": "2026/12/13",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "嘉義「＋1圈」地方創生成果展百萬獎勵扶植8組團隊展現創新成果",
+      "source": "嘉義市政府/勞青處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962623",
+      "date": "2026/12/13",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "從城市美學到新銳創作嘉義市勇奪TaiwanDesignBEST100三項殊榮",
+      "source": "嘉義市政府/文化局/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962622",
+      "date": "2026/12/13",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "青年走進社區、世代共創幸福嘉義市洄嘉青年計畫6年成果豐碩",
+      "source": "嘉義市政府/社會處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962621",
+      "date": "2026/12/13",
+      "query": "市府新聞"
+    },
     {
       "headline": "嘉有好店・農情正好嘉義市串聯城市品牌與農村特色開創在地產業新商機",
       "source": "嘉義市政府/建設處",
@@ -56,43 +84,15 @@
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961515",
       "date": "2026/12/11",
       "query": "市府新聞"
-    },
-    {
-      "headline": "20坪變220坪！黃敏惠市長揭牌北園國中「LIFE－嘉園」圖書館市府挹注近1,100萬打造校園新亮點",
-      "source": "嘉義市政府/教育處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961513",
-      "date": "2026/12/11",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "管樂走入城市！嘉義市國際管樂節街區巡演熱鬧開跑LED廣告車週末巡迴商圈",
-      "source": "嘉義市政府/文化局/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961510",
-      "date": "2026/12/11",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "土地撥用與土地徵收有何不同？",
-      "source": "嘉義市政府/地政處/地用及重劃科",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961336",
-      "date": "2026/12/11",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "115年長青健行活動租稅常識問答送好禮",
-      "source": "嘉義市政府/財政稅務局",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961415",
-      "date": "2026/12/10",
-      "query": "市府新聞"
     }
   ],
   "complaint_stats": {
-    "total": 82076,
-    "record_count": 515,
+    "total": 82022,
+    "record_count": 461,
     "category_counts": {
       "公共安全": 41262,
       "交通停車": 7743,
-      "道路路平": 250,
+      "道路路平": 196,
       "環境衛生": 5,
       "行政服務": 6
     },
@@ -107,11 +107,7 @@
         "公有停車場": 38
       },
       "道路路平": {
-        "道路施工": 6,
-        "市府工程": 9,
-        "電信管線": 3,
-        "電力管線": 54,
-        "自來水管線": 6,
+        "電力管線": 24,
         "橋梁設施": 172
       },
       "環境衛生": {
@@ -127,7 +123,7 @@
         "count": 12
       },
       {
-        "road": "西區劉厝村里劉厝路",
+        "road": "東區太平村里新生路5",
         "count": 2
       },
       {
@@ -147,19 +143,19 @@
         "count": 2
       },
       {
-        "road": "東區長竹村里盧厝85",
+        "road": "東區東川村里民權路3",
         "count": 1
       },
       {
-        "road": "西區福民村里徐州三街",
+        "road": "東區太平村里林森東路",
         "count": 1
       },
       {
-        "road": "東區東興村里中山路",
+        "road": "西區劉厝村里",
         "count": 1
       },
       {
-        "road": "西區下埤村里國治街3",
+        "road": "西區竹村村里",
         "count": 1
       }
     ],
@@ -174,7 +170,7 @@
       },
       {
         "category": "道路路平",
-        "count": 250
+        "count": 196
       },
       {
         "category": "行政服務",
@@ -197,12 +193,12 @@
       "2022": 3112,
       "2023": 3318,
       "2024": 3270,
-      "2025": 8907,
-      "2026": 6146,
+      "2025": 8890,
+      "2026": 6109,
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-13T03:48:37.359468",
+    "updated_at": "2026-12-13T20:49:49.565664",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
