@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-13T20:52:22.903472",
+  "updated_at": "2026-12-14T12:12:40.776832",
   "news": [
+    {
+      "headline": "黃敏惠市長頒發第12屆里長當選證書期勉延續服務熱忱、攜手深耕地方",
+      "source": "嘉義市政府/嘉義市選舉委員會/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962680",
+      "date": "2026/12/14",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "北港路產業發展專區報內政部審議黃敏惠市長「西區大發展」邁入新階段",
+      "source": "嘉義市政府/都市發展處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962665",
+      "date": "2026/12/14",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "老藥廠搖身特色民宿！「來嘉住住」保留歷史記憶黃敏惠市長祝福老屋再創新生命",
+      "source": "嘉義市政府/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962662",
+      "date": "2026/12/14",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "讓世界看見嘉義、看見台灣！HelloTaiwan執行長江明信拜會黃敏惠市長盼深化國際交流",
+      "source": "嘉義市政府/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962652",
+      "date": "2026/12/14",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "智慧回收夯嘉義市回收量再創佳績",
+      "source": "嘉義市政府/嘉義市政府環境保護局/資源循環管理科",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961518",
+      "date": "2026/12/14",
+      "query": "市府新聞"
+    },
     {
       "headline": "《我們的藍調時光》重返青春畢旅地嘉義市鍾欣凌「初戀抵嘉」與影迷相見",
       "source": "嘉義市政府/文化局/觀光新聞處",
@@ -48,41 +83,6 @@
       "source": "嘉義市政府/教育處/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962572",
       "date": "2026/12/12",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉義市長黃敏惠出席南華大學三好教育園區啟用見證星雲大師教育願心傳承",
-      "source": "嘉義市政府/教育處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962571",
-      "date": "2026/12/12",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉義市兩校校慶文雅國小風雨球場跑道啟用、僑平國小實踐低碳永續教育",
-      "source": "嘉義市政府/教育處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962570",
-      "date": "2026/12/12",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "紙餐具「清、分、疊」、回收好便利",
-      "source": "嘉義市政府/西區公所",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961508",
-      "date": "2026/12/12",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "主愛諸羅‧點亮24載傳承之光！嘉義市「2026平安夜踩街報佳音」溫暖登場",
-      "source": "嘉義市政府/民政處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962523",
-      "date": "2026/12/11",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉市玉山國中65週年校慶「65同行、築夢登峰」特色教育展現辦學成果",
-      "source": "嘉義市政府/教育處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961515",
-      "date": "2026/12/11",
       "query": "市府新聞"
     }
   ],
@@ -198,7 +198,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-13T20:49:49.565664",
+    "updated_at": "2026-12-14T12:10:06.728184",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
