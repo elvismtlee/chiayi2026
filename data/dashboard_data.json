@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-16T20:49:14.264462",
+  "updated_at": "2026-12-17T04:28:30.718853",
   "news": [
+    {
+      "headline": "護空品守荷包滿5年燃油機車每年應按時完成定檢",
+      "source": "嘉義市政府/嘉義市政府環境保護局/環境品質管理科",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963031",
+      "date": "2026/12/17",
+      "query": "市府新聞"
+    },
     {
       "headline": "智慧回收夯嘉義市回收量再創佳績",
       "source": "嘉義市政府/環保局/觀光新聞處",
@@ -75,13 +82,6 @@
       "headline": "黃敏惠市長頒發第12屆里長當選證書期勉延續服務熱忱、攜手深耕地方",
       "source": "嘉義市政府/嘉義市選舉委員會/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962680",
-      "date": "2026/12/14",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "北港路產業發展專區報內政部審議黃敏惠市長「西區大發展」邁入新階段",
-      "source": "嘉義市政府/都市發展處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962665",
       "date": "2026/12/14",
       "query": "市府新聞"
     }
@@ -202,7 +202,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-16T20:46:39.770094",
+    "updated_at": "2026-12-17T04:26:10.343398",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
