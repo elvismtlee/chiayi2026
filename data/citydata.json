@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-17T12:17:35.474898",
+  "updated_at": "2026-12-17T21:47:39.605037",
   "aqi_realtime": [
     {
       "station": "嘉義市（Open-Meteo 模型）",
-      "aqi": 15,
-      "pm25": 10.8,
-      "pm10": 11.7,
-      "o3": 6.0,
-      "no2": 67.0,
+      "aqi": 14,
+      "pm25": 10.3,
+      "pm10": 10.9,
+      "o3": 7.0,
+      "no2": 46.4,
       "status": "良好",
       "pollutant": "PM2.5",
-      "time": "2026-12-17T20:00",
+      "time": "2026-12-18T05:00",
       "source": "Open-Meteo"
     }
   ],
@@ -19,23 +19,23 @@
   "weather": [
     {
       "station": "嘉義市（Open-Meteo）",
-      "temp": "20.6",
-      "apparent_temp": "23.5",
-      "humidity": "95",
+      "temp": "17.8",
+      "apparent_temp": "20.0",
+      "humidity": "96",
       "rainfall": "0.0",
-      "wind_speed": "5.8",
-      "wind_dir": "9",
-      "cloud": "16",
-      "weather": "晴",
-      "time": "2026-12-17 20:15",
+      "wind_speed": "1.7",
+      "wind_dir": "103",
+      "cloud": "19",
+      "weather": "霧",
+      "time": "2026-12-18 05:45",
       "source": "Open-Meteo"
     }
   ],
   "announcements": [
     {
-      "title": "健康城市典範！嘉市獲頒《康健》永續健康城市非六都第一黃敏惠市長：健康政策要「看得遠、做得早、不中斷」 - 嘉義市政府衛生局",
-      "date": "Tue, 15 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vRmhBcGJxQ2FBeHQ3LU1oN1dJWU1pSkt2dWJQUGYtVXQ2LXdfNm43dUpnd1R3d0tYc3F6OFBXSlBIMnBBb3hWNVphdHdUckk3eXVVUTYwSXZ2VEk3Ull6dmowWVk2M2szWW9jVWtUTQ?oc=5",
+      "title": "嘉義市表揚戒菸與流感疫苗接種績優團隊 82歲金牌志工服務逾1萬3千小時 - 嘉義市政府衛生局",
+      "date": "Thu, 17 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92SGhHNk9FbS1Lc3pVajdjTWNnZkdYa0hrdHZ0ODkybDVuMElrcGF5emhyS0RsdlNmQUVzZkg2aExSdXVsd2RLdFl3MU10M19rMDcwNjlFS0dzMkw2Y0VYZTluTndESnl5RlJoeXBPUmdnbTZOY0NieDZlWVo?oc=5",
       "desc": "",
       "source": "Google新聞"
     },
@@ -47,9 +47,9 @@
       "source": "Google新聞"
     },
     {
-      "title": "嘉義市2民宿蟬聯金質好客民宿 老屋文化漫遊再獲肯定 - 墨新聞-MORE News",
-      "date": "Thu, 17 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9UcnJlZkJEM05UYlIwci1kNE5WdzlqY3ZicnI2VzBwaTN2Y05KamY4X3hpWFhXSFpzZ0M3aGVxcUdUQQ?oc=5",
+      "title": "健康城市典範！嘉市獲頒《康健》永續健康城市非六都第一黃敏惠市長：健康政策要「看得遠、做得早、不中斷」 - 嘉義市政府衛生局",
+      "date": "Tue, 15 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vRmhBcGJxQ2FBeHQ3LU1oN1dJWU1pSkt2dWJQUGYtVXQ2LXdfNm43dUpnd1R3d0tYc3F6OFBXSlBIMnBBb3hWNVphdHdUckk3eXVVUTYwSXZ2VEk3Ull6dmowWVk2M2szWW9jVWtUTQ?oc=5",
       "desc": "",
       "source": "Google新聞"
     },
@@ -61,16 +61,16 @@
       "source": "Google新聞"
     },
     {
-      "title": "政府掛保證！嘉市141家餐飲店通過食安評核 到「三金」好店消費加碼抽日本雙人遊 - 嘉義市政府衛生局",
-      "date": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wYlFBMnE5N1p6ckRYc0VaWG5VRlBJZUVibEdGRzRUeUxHdzZoZEczUld3SjZ2ZmptRmRVelBXY09rOGplcXh2cnR5dEMwSGtqWXh3WUdKQU1lRVE2QUNLckFBNEszOWhUcU5lZEwxS2ZvaFprQnhHZ3hxVjU?oc=5",
+      "title": "嘉義市2民宿蟬聯金質好客民宿 老屋文化漫遊再獲肯定 - 墨新聞-MORE News",
+      "date": "Thu, 17 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9UcnJlZkJEM05UYlIwci1kNE5WdzlqY3ZicnI2VzBwaTN2Y05KamY4X3hpWFhXSFpzZ0M3aGVxcUdUQQ?oc=5",
       "desc": "",
       "source": "Google新聞"
     },
     {
-      "title": "嘉義市「肌力全開運動會」六大關卡「肌」戰體能 活力滿載 - 嘉義市政府衛生局",
-      "date": "Mon, 14 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZSkxGcE1acUQ4b2FCVzNvcy1iOTk0NGJMaF9QbjU1S2lWdzFocTVYdVJLNm5QQUlEeG8yV3FBeExFSTNWQXBURFBUZHRfdXZXQmpja3RPWnVEWDJkQlo2cnItS0pRTUlLcWJtbDBFbS05Xy1tc2lTei1MbWg?oc=5",
+      "title": "嘉義市政府115年12月份公報發佈 - 蕃新聞",
+      "date": "Wed, 16 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85aDBYWHI4eXFYOC1GSEt2c1FVMHk3V3RRSzlpS2lJVnZxdVVXU1BXZk9ua3g2V25wZk1vVEMxYml5a3YxeDUzU0xJOGRwX20yREE?oc=5",
       "desc": "",
       "source": "Google新聞"
     }
@@ -238,7 +238,7 @@
       "lat": 23.481634,
       "lng": 120.453745,
       "total": 45,
-      "available": 5,
+      "available": 18,
       "addr": "中山路199號(對面)"
     },
     {
@@ -247,7 +247,7 @@
       "lat": 23.482012,
       "lng": 120.457342,
       "total": 22,
-      "available": 2,
+      "available": 5,
       "addr": "中山路98號(前)"
     },
     {
@@ -256,7 +256,7 @@
       "lat": 23.482663,
       "lng": 120.462988,
       "total": 25,
-      "available": 2,
+      "available": 6,
       "addr": "中山路2號(前)"
     },
     {
@@ -274,7 +274,7 @@
       "lat": 23.477031,
       "lng": 120.465573,
       "total": 34,
-      "available": 0,
+      "available": 5,
       "addr": "大雅路二段738號(前)"
     },
     {
@@ -283,7 +283,7 @@
       "lat": 23.4798596,
       "lng": 120.4488291,
       "total": 20,
-      "available": 12,
+      "available": 6,
       "addr": "中山路306號"
     },
     {
@@ -292,7 +292,7 @@
       "lat": 23.47963,
       "lng": 120.44583,
       "total": 20,
-      "available": 12,
+      "available": 6,
       "addr": "中山路386號"
     },
     {
@@ -301,7 +301,7 @@
       "lat": 23.47917,
       "lng": 120.44186,
       "total": 99,
-      "available": 79,
+      "available": 78,
       "addr": "中山路524號"
     },
     {
@@ -310,7 +310,7 @@
       "lat": 23.47877,
       "lng": 120.44089,
       "total": 42,
-      "available": 21,
+      "available": 30,
       "addr": "中山路528號"
     },
     {
@@ -319,7 +319,7 @@
       "lat": 23.47283,
       "lng": 120.44029,
       "total": 5,
-      "available": 0,
+      "available": 3,
       "addr": "垂楊路575號"
     },
     {
@@ -328,7 +328,7 @@
       "lat": 23.47336,
       "lng": 120.44604,
       "total": 14,
-      "available": 9,
+      "available": 6,
       "addr": "垂楊路351號"
     },
     {
@@ -337,7 +337,7 @@
       "lat": 23.4738724,
       "lng": 120.4493073,
       "total": 20,
-      "available": 9,
+      "available": 8,
       "addr": "垂楊路434號"
     },
     {
@@ -355,7 +355,7 @@
       "lat": 23.486138,
       "lng": 120.453829,
       "total": 20,
-      "available": 9,
+      "available": 4,
       "addr": "忠孝路284號(旁)"
     },
     {
@@ -364,7 +364,7 @@
       "lat": 23.48091,
       "lng": 120.43012,
       "total": 20,
-      "available": 3,
+      "available": 2,
       "addr": "北港路312號東側"
     },
     {
@@ -373,7 +373,7 @@
       "lat": 23.48465,
       "lng": 120.43354,
       "total": 14,
-      "available": 13,
+      "available": 4,
       "addr": "友愛興達路口"
     },
     {
@@ -382,7 +382,7 @@
       "lat": 23.48931,
       "lng": 120.4361,
       "total": 15,
-      "available": 8,
+      "available": 4,
       "addr": "自由路298號"
     },
     {
@@ -391,7 +391,7 @@
       "lat": 23.49265,
       "lng": 120.43191,
       "total": 15,
-      "available": 7,
+      "available": 9,
       "addr": "自由路492號"
     },
     {
@@ -414,5 +414,5 @@
     }
   ],
   "water": [],
-  "fetch_seconds": 95.1
+  "fetch_seconds": 95.0
 }
