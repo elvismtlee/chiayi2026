@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-17T04:28:30.718853",
+  "updated_at": "2026-12-17T12:19:10.562051",
   "news": [
+    {
+      "headline": "嘉義市兩家民宿蟬聯金質好客民宿淌淌時光、小小逐月坊展現老屋待客魅力",
+      "source": "嘉義市政府/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963038",
+      "date": "2026/12/17",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "8年市政堅持教育優先！黃敏惠市長表揚54名幼教人員致敬「希望工程師」",
+      "source": "嘉義市政府/教育處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963032",
+      "date": "2026/12/17",
+      "query": "市府新聞"
+    },
     {
       "headline": "護空品守荷包滿5年燃油機車每年應按時完成定檢",
       "source": "嘉義市政府/嘉義市政府環境保護局/環境品質管理科",
@@ -69,20 +83,6 @@
       "source": "嘉義市政府/文化局/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962776",
       "date": "2026/12/15",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉市代表隊115年全國語文競賽傳捷報！勇奪10特優、27優等獲獎率近89%",
-      "source": "嘉義市政府/教育處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962774",
-      "date": "2026/12/15",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "黃敏惠市長頒發第12屆里長當選證書期勉延續服務熱忱、攜手深耕地方",
-      "source": "嘉義市政府/嘉義市選舉委員會/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962680",
-      "date": "2026/12/14",
       "query": "市府新聞"
     }
   ],
@@ -202,7 +202,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-17T04:26:10.343398",
+    "updated_at": "2026-12-17T12:17:19.123866",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
