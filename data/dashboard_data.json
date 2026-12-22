@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-22T00:02:22.720107",
+  "updated_at": "2026-12-22T06:07:42.544994",
   "news": [
+    {
+      "headline": "嘉義帝爺會平安遶境祈福活動將登場！交管資訊公開",
+      "source": "嘉義市政府/警察局/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963352",
+      "date": "2026/12/22",
+      "query": "市府新聞"
+    },
     {
       "headline": "感謝重大交通建設背後的無名英雄黃敏惠市長慰勉鐵路高架化工程團隊",
       "source": "嘉義市政府/交通處/觀光新聞處",
@@ -75,13 +82,6 @@
       "headline": "「陸海空軍校Battle」六支軍樂隊齊聚嘉市雨中磅礡樂音昂揚！吹響澆不熄青春的熱血與榮耀",
       "source": "嘉義市政府/文化局/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963209",
-      "date": "2026/12/19",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "國際樂聲響徹嘉市！2026嘉管節踩街嘉年華熱鬧登場展現管樂之都城市魅力",
-      "source": "嘉義市政府/文化局/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963208",
       "date": "2026/12/19",
       "query": "市府新聞"
     }
@@ -202,7 +202,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-22T00:00:29.593110",
+    "updated_at": "2026-12-22T06:05:57.787104",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
