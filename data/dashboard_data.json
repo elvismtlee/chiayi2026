@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-24T04:46:52.206991",
+  "updated_at": "2026-12-24T13:14:13.461049",
   "news": [
+    {
+      "headline": "嘉義市觀光旅宿再開紅盤！住宿業銷售額前10月突破30.78億元提前刷新歷史紀錄",
+      "source": "嘉義市政府/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963589",
+      "date": "2026/12/24",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "北社尾保安宮睽違多年舉辦護國祈安清醮黃敏惠市長祈願國泰民安、四境平安",
+      "source": "嘉義市政府/民政處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963588",
+      "date": "2026/12/24",
+      "query": "市府新聞"
+    },
     {
       "headline": "嘉義市政府辦理「114年農林漁牧業普查」榮獲特優第一名殊榮",
       "source": "嘉義市政府/主計處",
@@ -69,20 +83,6 @@
       "source": "嘉義市政府/警察局/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963352",
       "date": "2026/12/22",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "感謝重大交通建設背後的無名英雄黃敏惠市長慰勉鐵路高架化工程團隊",
-      "source": "嘉義市政府/交通處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963303",
-      "date": "2026/12/21",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "跨越百年獄政歷史嘉義舊監獄與日本月形樺戶博物館締結友好協定",
-      "source": "嘉義市政府/文化局/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963295",
-      "date": "2026/12/21",
       "query": "市府新聞"
     }
   ],
@@ -203,7 +203,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-24T04:44:16.110526",
+    "updated_at": "2026-12-24T13:11:40.082119",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
