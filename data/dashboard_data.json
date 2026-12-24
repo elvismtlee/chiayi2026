@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-23T22:33:30.114155",
+  "updated_at": "2026-12-24T04:46:52.206991",
   "news": [
+    {
+      "headline": "嘉義市政府辦理「114年農林漁牧業普查」榮獲特優第一名殊榮",
+      "source": "嘉義市政府/主計處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963574",
+      "date": "2026/12/24",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "嘉市衛生局化身聖誕老人送健康繪本平安守護「嘉」寶貝",
+      "source": "嘉義市政府/衛生局/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963156",
+      "date": "2026/12/24",
+      "query": "市府新聞"
+    },
     {
       "headline": "嘉義市「老宅延壽」115年度補助首波核定申請出爐!",
       "source": "嘉義市政府/都市發展處",
@@ -68,20 +82,6 @@
       "headline": "跨越百年獄政歷史嘉義舊監獄與日本月形樺戶博物館締結友好協定",
       "source": "嘉義市政府/文化局/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963295",
-      "date": "2026/12/21",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "開心買，上網廣告販售環境用藥觸法受罰",
-      "source": "嘉義市政府/嘉義市政府環境保護局/綜合計畫科",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963120",
-      "date": "2026/12/21",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "科技有力、服務有愛嘉義市勇奪第9屆政府服務獎雙殊榮",
-      "source": "嘉義市政府/企劃處/警察局/衛生局",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963270",
       "date": "2026/12/21",
       "query": "市府新聞"
     }
@@ -203,11 +203,11 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-23T22:31:11.750290",
+    "updated_at": "2026-12-24T04:44:16.110526",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
-    "meetings_count": 3,
+    "meetings_count": 10,
     "councilors": [
       "傅大偉",
       "黃露慧",
