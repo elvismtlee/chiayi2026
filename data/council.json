@@ -1,220 +1,123 @@
 {
-  "meetings": [
-    {
-      "date": "2026/08/14",
-      "type": "嘉義市議會第11屆第7次定期會暨115年第1、2、3次臨時會",
-      "source": "council_announce"
-    },
-    {
-      "date": "2026/03/23",
-      "type": "嘉義市議會第11屆第6次定期會暨114年第4、5、6次臨時會",
-      "source": "council_announce"
-    },
-    {
-      "date": "2025/08/01",
-      "type": "嘉義市議會第11屆第5次定期會暨114年第1、2、3次臨時會",
-      "source": "council_announce"
-    },
-    {
-      "date": "2025/03/24",
-      "type": "嘉義市議會第11屆第4次定期會暨113年第4、5、6次臨時會",
-      "source": "council_announce"
-    },
-    {
-      "date": "2024/09/30",
-      "type": "嘉義市議會第11屆第3次定期會暨113年第1、2、3次臨時會",
-      "source": "council_announce"
-    },
-    {
-      "date": "2024/04/17",
-      "type": "嘉義市議會第11屆第2次定期會暨112年第4、5、6次臨時會",
-      "source": "council_announce"
-    },
-    {
-      "date": "2024/04/17",
-      "type": "嘉義市議會第11屆第1次定期會暨112年第1、2、3次臨時會",
-      "source": "council_announce"
-    },
-    {
-      "date": "2026/12/10",
-      "type": "議員報到",
-      "source": "council_schedule"
-    },
-    {
-      "date": "2026/12/11",
-      "type": "各審查委員會聯席會議審查",
-      "source": "council_schedule"
-    },
-    {
-      "date": "2026/12/14",
-      "type": "討論議案",
-      "source": "council_schedule"
-    }
-  ],
+  "meetings": [],
   "councilors": [
     {
-      "name": "本會",
-      "source": "scraped"
-    },
-    {
-      "name": "歷屆",
-      "source": "scraped"
-    },
-    {
-      "name": "本屆",
-      "source": "scraped"
-    },
-    {
-      "name": "陳姿妏及",
-      "source": "scraped"
-    },
-    {
-      "name": "會不受理",
-      "source": "scraped"
-    },
-    {
       "name": "傅大偉",
+      "party": "",
       "source": "static"
     },
     {
       "name": "黃露慧",
+      "party": "",
       "source": "static"
     },
     {
       "name": "黃盈智",
+      "party": "",
       "source": "static"
     },
     {
       "name": "陳家平",
+      "party": "",
       "source": "static"
     },
     {
       "name": "張敏琪",
+      "party": "",
       "source": "static"
     },
     {
       "name": "郭定緯",
+      "party": "",
       "source": "static"
     },
     {
       "name": "張榮藏",
+      "party": "",
       "source": "static"
     },
     {
       "name": "顏田慎節",
+      "party": "",
       "source": "static"
     },
     {
       "name": "戴寧",
+      "party": "",
       "source": "static"
     },
     {
       "name": "李奕德",
+      "party": "",
       "source": "static"
     },
     {
       "name": "陳姿妏",
+      "party": "",
       "source": "static"
     },
     {
       "name": "張秀華",
+      "party": "",
       "source": "static"
     },
     {
       "name": "鄭光宏",
+      "party": "",
       "source": "static"
     },
     {
       "name": "黃敏修",
+      "party": "",
       "source": "static"
     },
     {
       "name": "黃思婷",
+      "party": "",
       "source": "static"
     },
     {
       "name": "黃大祐",
+      "party": "",
       "source": "static"
     },
     {
       "name": "林煒軒",
+      "party": "",
       "source": "static"
     },
     {
       "name": "蘇澤峰",
+      "party": "",
       "source": "static"
     },
     {
       "name": "孫貫志",
+      "party": "",
       "source": "static"
     },
     {
       "name": "蔡文旭",
+      "party": "",
       "source": "static"
     },
     {
       "name": "蔡坤叡",
+      "party": "",
       "source": "static"
     },
     {
       "name": "李忠曆",
+      "party": "",
       "source": "static"
     },
     {
       "name": "王浩",
+      "party": "",
       "source": "static"
     }
   ],
-  "question_records": [
-    {
-      "councilor": "陳家平",
-      "year": 2026,
-      "snippet": "日上午十一時，本會召開程序委員會115年第8次會議，審議市政府提案2案及第6次臨時會議事日程表，會議由副議長張榮藏主持，議長陳姿妏及議員張秀華、李忠曆、孫貫志、陳家平、黃敏修、林煒軒等人出席，會中決議受理市政府提案2案及本次臨時會議程自12月10日起至12月14日止，會期共計5日。而市府提案係115",
-      "source_url": "https://www.cycc.gov.tw/Default.aspx"
-    },
-    {
-      "councilor": "張榮藏",
-      "year": 2026,
-      "snippet": "會審議市府提案及議事日程表。 今(4)日上午十一時，本會召開程序委員會115年第8次會議，審議市政府提案2案及第6次臨時會議事日程表，會議由副議長張榮藏主持，議長陳姿妏及議員張秀華、李忠曆、孫貫志、陳家平、黃敏修、林煒軒等人出席，會中決議受理市政府提案2案及本次臨時會議程自12月10日起至12月14",
-      "source_url": "https://www.cycc.gov.tw/Default.aspx"
-    },
-    {
-      "councilor": "陳姿妏",
-      "year": 2026,
-      "snippet": "議事日程表。 今(4)日上午十一時，本會召開程序委員會115年第8次會議，審議市政府提案2案及第6次臨時會議事日程表，會議由副議長張榮藏主持，議長陳姿妏及議員張秀華、李忠曆、孫貫志、陳家平、黃敏修、林煒軒等人出席，會中決議受理市政府提案2案及本次臨時會議程自12月10日起至12月14日止，會期共計5",
-      "source_url": "https://www.cycc.gov.tw/Default.aspx"
-    },
-    {
-      "councilor": "張秀華",
-      "year": 2026,
-      "snippet": "今(4)日上午十一時，本會召開程序委員會115年第8次會議，審議市政府提案2案及第6次臨時會議事日程表，會議由副議長張榮藏主持，議長陳姿妏及議員張秀華、李忠曆、孫貫志、陳家平、黃敏修、林煒軒等人出席，會中決議受理市政府提案2案及本次臨時會議程自12月10日起至12月14日止，會期共計5日。而市府提案",
-      "source_url": "https://www.cycc.gov.tw/Default.aspx"
-    },
-    {
-      "councilor": "黃敏修",
-      "year": 2026,
-      "snippet": "一時，本會召開程序委員會115年第8次會議，審議市政府提案2案及第6次臨時會議事日程表，會議由副議長張榮藏主持，議長陳姿妏及議員張秀華、李忠曆、孫貫志、陳家平、黃敏修、林煒軒等人出席，會中決議受理市政府提案2案及本次臨時會議程自12月10日起至12月14日止，會期共計5日。而市府提案係115年度本市",
-      "source_url": "https://www.cycc.gov.tw/Default.aspx"
-    },
-    {
-      "councilor": "林煒軒",
-      "year": 2026,
-      "snippet": "會召開程序委員會115年第8次會議，審議市政府提案2案及第6次臨時會議事日程表，會議由副議長張榮藏主持，議長陳姿妏及議員張秀華、李忠曆、孫貫志、陳家平、黃敏修、林煒軒等人出席，會中決議受理市政府提案2案及本次臨時會議程自12月10日起至12月14日止，會期共計5日。而市府提案係115年度本市總預算第",
-      "source_url": "https://www.cycc.gov.tw/Default.aspx"
-    },
-    {
-      "councilor": "孫貫志",
-      "year": 2026,
-      "snippet": "今(4)日上午十一時，本會召開程序委員會115年第8次會議，審議市政府提案2案及第6次臨時會議事日程表，會議由副議長張榮藏主持，議長陳姿妏及議員張秀華、李忠曆、孫貫志、陳家平、黃敏修、林煒軒等人出席，會中決議受理市政府提案2案及本次臨時會議程自12月10日起至12月14日止，會期共計5日。而市府提案",
-      "source_url": "https://www.cycc.gov.tw/Default.aspx"
-    },
-    {
-      "councilor": "李忠曆",
-      "year": 2026,
-      "snippet": "/> 今(4)日上午十一時，本會召開程序委員會115年第8次會議，審議市政府提案2案及第6次臨時會議事日程表，會議由副議長張榮藏主持，議長陳姿妏及議員張秀華、李忠曆、孫貫志、陳家平、黃敏修、林煒軒等人出席，會中決議受理市政府提案2案及本次臨時會議程自12月10日起至12月14日止，會期共計5日。而市",
-      "source_url": "https://www.cycc.gov.tw/Default.aspx"
-    }
-  ],
+  "question_records": [],
   "councilor_names": [
     "傅大偉",
     "黃露慧",
@@ -240,5 +143,5 @@
     "李忠曆",
     "王浩"
   ],
-  "updated_at": "2026-12-24T22:28:48.898007"
+  "updated_at": "2026-12-25T04:27:12.691909"
 }

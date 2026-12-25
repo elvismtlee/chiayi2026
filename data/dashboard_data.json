@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:30:26.440959",
+  "updated_at": "2026-12-25T04:28:57.449469",
   "news": [
     {
       "headline": "嘉義市觀光旅宿再開紅盤！住宿業銷售額前10月突破30.78億元提前刷新歷史紀錄",
@@ -203,11 +203,11 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-24T22:28:40.335636",
+    "updated_at": "2026-12-25T04:25:41.550883",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
-    "meetings_count": 10,
+    "meetings_count": 0,
     "councilors": [
       "傅大偉",
       "黃露慧",
@@ -233,7 +233,7 @@
       "李忠曆",
       "王浩"
     ],
-    "question_count": 8
+    "question_count": 0
   },
   "citizen_stats": {},
   "social_posts": [
