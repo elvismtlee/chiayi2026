@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-25T04:28:57.449469",
+  "updated_at": "2026-12-25T13:02:53.773328",
   "news": [
+    {
+      "headline": "嘉市第12屆里長宣誓就職王美惠市長致贈賀匾攜手深化基層服務",
+      "source": "嘉義市政府/民政處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963658",
+      "date": "2026/12/25",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "嘉義市第12屆市長王美惠宣誓就職接棒市政開創城市發展新篇章",
+      "source": "嘉義市政府/民政處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963655",
+      "date": "2026/12/25",
+      "query": "市府新聞"
+    },
     {
       "headline": "嘉義市觀光旅宿再開紅盤！住宿業銷售額前10月突破30.78億元提前刷新歷史紀錄",
       "source": "嘉義市政府/觀光新聞處",
@@ -69,20 +83,6 @@
       "source": "嘉義市政府/警察局/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963473",
       "date": "2026/12/23",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "百年林鐵迎接嶄新世代！森里號亮相黃敏惠市長「送給嘉義人最美好的禮物」",
-      "source": "嘉義市政府/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963397",
-      "date": "2026/12/22",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉義帝爺會平安遶境祈福活動將登場！交管資訊公開",
-      "source": "嘉義市政府/警察局/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963352",
-      "date": "2026/12/22",
       "query": "市府新聞"
     }
   ],
@@ -203,7 +203,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-25T04:25:41.550883",
+    "updated_at": "2026-12-25T12:59:34.264693",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
