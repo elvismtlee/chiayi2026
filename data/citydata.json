@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-27T12:35:49.912383",
+  "updated_at": "2026-12-27T21:59:31.921831",
   "aqi_realtime": [
     {
       "station": "嘉義市（Open-Meteo 模型）",
-      "aqi": 30,
-      "pm25": 21.9,
-      "pm10": 26.3,
-      "o3": 49.0,
-      "no2": 32.8,
+      "aqi": 23,
+      "pm25": 16.9,
+      "pm10": 20.1,
+      "o3": 42.0,
+      "no2": 23.5,
       "status": "良好",
       "pollutant": "PM2.5",
-      "time": "2026-12-27T20:00",
+      "time": "2026-12-28T05:00",
       "source": "Open-Meteo"
     }
   ],
@@ -27,30 +27,37 @@
   "weather": [
     {
       "station": "嘉義市（Open-Meteo）",
-      "temp": "12.4",
-      "apparent_temp": "11.2",
-      "humidity": "81",
+      "temp": "12.0",
+      "apparent_temp": "12.0",
+      "humidity": "89",
       "rainfall": "0.0",
-      "wind_speed": "6.7",
-      "wind_dir": "360",
-      "cloud": "100",
-      "weather": "陰天",
-      "time": "2026-12-27 20:30",
+      "wind_speed": "0.6",
+      "wind_dir": "342",
+      "cloud": "72",
+      "weather": "多雲",
+      "time": "2026-12-28 05:45",
       "source": "Open-Meteo"
     }
   ],
   "announcements": [
     {
-      "title": "嘉義市勇奪2026《康健》永續健康城市非六都金獎黃敏惠市長：讓健康融入日常，打造全齡幸福城市 - 嘉義市政府衛生局",
-      "date": "Wed, 23 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtNHZUM1BYTFBvM3Fyc3hfUXd3elU1M0c3NENmai1reU02b0xRcURNOFlOdHpWUnltdmc1ckloUWVQXzluZHUzNFM2cWlqbDd6V0tGYnJ6T1pTT3RnNlZoODc4ZVNsVlFEZTlFRHd6R3Npd3V5cnlfRVQtdm0?oc=5",
+      "title": "兒童發展篩檢及聯合評估服務 - 嘉義市政府衛生局",
+      "date": "Thu, 24 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LREQtbFo2dXhCYTVEWU51MFE5VnJWbjJWMGQ5ZHJCNnRLZE9ack1oc3NOOWNNRnA2NXBieTFEb3lUSlU2eGhvLV83cUdLeHZnb085cWt1aw?oc=5",
       "desc": "",
       "source": "Google新聞"
     },
     {
-      "title": "嘉義市、台東縣小內閣都向南市府借將 嘉縣府班底留任升遷多 - udn",
+      "title": "嘉義市、台東縣小內閣都向南市府借將 嘉縣府班底留任升遷多 - UDN",
       "date": "Wed, 23 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Gclp2NzkyUWxrMm4tZlByVFBBOHFMN1MxOVRsVFZNWjBub1lnZjVZUURoa0RoTGVuSldsMURNYkZwOTN4bl92dms4cHhubE5CZXlj0gFYQVVfeXFMTU9qZHljT1BmMTVyZDd0b3FodHZ2YTNZa3YxLUJDMHhFSHBSMDhMMG5uSVQ1VHV3VVBvR3dZTXJqaHNHbkVZdDlfTHpsRmxQQy1LRjktRHVqeQ?oc=5",
+      "desc": "",
+      "source": "Google新聞"
+    },
+    {
+      "title": "嘉義市勇奪2026《康健》永續健康城市非六都金獎黃敏惠市長：讓健康融入日常，打造全齡幸福城市 - 嘉義市政府衛生局",
+      "date": "Wed, 23 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtNHZUM1BYTFBvM3Fyc3hfUXd3elU1M0c3NENmai1reU02b0xRcURNOFlOdHpWUnltdmc1ckloUWVQXzluZHUzNFM2cWlqbDd6V0tGYnJ6T1pTT3RnNlZoODc4ZVNsVlFEZTlFRHd6R3Npd3V5cnlfRVQtdm0?oc=5",
       "desc": "",
       "source": "Google新聞"
     },
@@ -62,13 +69,6 @@
       "source": "Google新聞"
     },
     {
-      "title": "嘉義市「肌力全開運動會」六大關卡「肌」戰體能 活力滿載 - 嘉義市政府衛生局",
-      "date": "Thu, 24 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZSkxGcE1acUQ4b2FCVzNvcy1iOTk0NGJMaF9QbjU1S2lWdzFocTVYdVJLNm5QQUlEeG8yV3FBeExFSTNWQXBURFBUZHRfdXZXQmpja3RPWnVEWDJkQlo2cnItS0pRTUlLcWJtbDBFbS05Xy1tc2lTei1MbWg?oc=5",
-      "desc": "",
-      "source": "Google新聞"
-    },
-    {
       "title": "嘉義市議長、副議長出爐 王美惠盼府會攜手合作 - 自由時報",
       "date": "Fri, 25 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16WlFnY291cmowUXk3VVotel9qMmdnRE5OV2VmbDlpRC1BTjdNdGU3SmFVVjJ4eGNCSTlzd2VRZWJnRzM3aXROREF5MEdxelRuV2xDTFFEZnpRNmxsclczOEd0S1I2cGgxT1HSAW9BVV95cUxNVnhwQ2JGN09POC1Cdk00eWFpcHRBVHBQSHVUTFY4b2JPcl9ra1Fyd1lJR21DRDR2bFczZ0ppZklGQWlWemVKcDJyM0NGdVg3cjUwWXN3REJwY19Rb1RJVzlWVFhEa3lFMlkybFptSW8?oc=5",
@@ -76,100 +76,20 @@
       "source": "Google新聞"
     },
     {
-      "title": "斜槓人才！台南市副秘徐健麟將出任嘉義市政府秘書長 - Newtalk新聞",
-      "date": "Wed, 23 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vMS1HNjd5M25GaG1wQnJfZnBGYzc2dk01TV9VTmd5ZUk2YV9JOXJGYUZCdW5aMGFVOHlNRHd0QmNGbHpyb1B4UXZwX0d2WnZBLXdqd2RLblZnRU0?oc=5",
+      "title": "嘉義市第12屆市長王美惠宣誓就職 接棒市政開創城市發展新篇章 - 中央社 CNA",
+      "date": "Fri, 25 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UNkx0QUZVc0xWZ1NxejVhUkhHSnhpT2lGSjRaNlNaRm9hWTFRSFI5SkhidEZwV1JxWTA2czExMFlPZTJ3RFFiTW5Hbi05QnRNTFNJNDN3?oc=5",
       "desc": "",
       "source": "Google新聞"
     }
   ],
-  "procurement": [
-    {
-      "title": "重大交通建設背後的無名英雄 黃敏惠慰勉鐵路高架化工程團隊 - 三星傳媒",
-      "date": "Tue, 22 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQTHlteml6cFNXT1RmdzJPUDdRcHVId2ZDOUt2QXFfeXBaZTlSOXBsWGJGY3FTQU51VUFGaV9hR20wTjdXazZaa2YzTzNnSG82aWtXRHJOQi1sTHBxZ0hpU2Q1SGlnQ0EwblduQ0ZuY3BxSlN2ZDNfN1NncktQQmlnTF9oTU1DSWlOMTNSMjdmWEZ2Z2hPLU8yYXphYlVVMUFBUEFkbVpoRVFxRnhYN0QySm5VcWVlVVUzYUdoanRmMEVIcWJmc3NIaE9fZnpWOWxPaWI2VUxtR1lNSTdRUFplVmJyYzVhMm1oZ3ZxcnVSVVJ0UmZ5MGFmbFI2dXBRZmNBa3VQbXFqLWx4M2JJWmZURDltUGd6bFZiWVUyb095akZQWWJTWHFLazhSbVY3SkFyTm1SOFM2YjRaOHRYQzhSNnAtb2tMeG44ZkNDdTU1STBIZjFwcEprRnNQdWRYWTJhaWVSbzJJbmRyZDJWcUhkbGgtRVFFQU5OTVROSVVJM20yZTNJc3RCbHh2NmFiRlc4VHJhMzREMDYzenRwSkdJUzlXSlUtUUdUTzRBNHg5WnJSZjA?oc=5",
-      "org": "新聞資訊",
-      "source": "Google新聞"
-    },
-    {
-      "title": "嘉義市鐵路高架化工程進度達64.27% 市府持續支持重大建設 - LIFE 生活網",
-      "date": "Mon, 21 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOUXVHdEtiaUFnbXIwVTExbGtWT1VYME11c3lsYkF6MEpfd2FWWDhLWTZwdHZCZXhmaG5Nb3lmcE1aaTlId1VoS0xIZWU1OE1TRU03aHZQNWo2S0NHWUZsTkZmOVExYk9mYmJiajBFX3F5RlI3X1pTV1cwZ2RjZVJyX1k0eEl3NWRXUUVZckJoQy1SME5NcG5WNTd0aWY4OGE0alNoZ0RmNEtobVliN3VBdmxaN2k4NlhPRVJ5R2oyNmROdUlQbUp1cFdqTnNxZ2ZUS09zaVlxUmp5dkhoU2ZHWlcxdXNpMklmSHVkU0MybEdJSmRUWGpXLWMtemhLOHM2RG1GUlF2anBDQWg4dWpvSnZDSi01RzBXYWdidkVRaVoxQ1k5bTl6NjNieW9Ubnh0Rnh0Z1p4b3FwbkZ6QmJORXlGTENzYVVfc2tjeGZxM3NSSEU0STZyMnlmZFNxVjlwcEE?oc=5",
-      "org": "新聞資訊",
-      "source": "Google新聞"
-    },
-    {
-      "title": "嘉義市水資源回收中心獲第26屆公共工程金質獎優等獎 - 蕃新聞",
-      "date": "Mon, 07 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oTEk2VnFGZjJGMWhHTG9WVXFuNkZfeEtLR0IyUVN4NDczMklZS1dVQzVxajlWQ01VNkliRlRNdHBoaldyNXc1V254S0htS0hYVlE?oc=5",
-      "org": "新聞資訊",
-      "source": "Google新聞"
-    },
-    {
-      "title": "2027全台捷運建設進度出爐！雙北萬大線拚年底完工、桃園綠線衝通車 中南部路網進入施工關鍵期 - PChome Online 新聞",
-      "date": "Sat, 12 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ042U3JYWTZEbjlwNTU4RlBSWFZhbTRBalJCazlqUWZ1Q1MxQ0RLWjN5V2RvUVhNV2c5OTVpVjdER0dHRnVKLS1HbUdjb3NzUEVVVlg1T1hPREd5TS1nTDc5WDlEUWRZSjBxRzdaVXdJLWpoTldlVzlzcUZFaUV4TU9VQXlhM1M3?oc=5",
-      "org": "新聞資訊",
-      "source": "Google新聞"
-    },
-    {
-      "title": "嘉義縣長翁章梁卸任前感恩茶會 勉縣府團隊持續努力跟上大建設大發展 - LIFE 生活網",
-      "date": "Tue, 22 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxNRnhTTnR3UjgwVGxXbk90bFNKdnloeGkzME1xaDMxUXA1WlNQSmJLa2VuY1FGbkwteTRYaGhVQmoyNnB0TUl3TzF2MWlnUUZsaEtVRU50Q1loLWJpakFOT1ZlN1cwUnBmU0FCdjFRYm9vRlZxWVRKdU9Nb1B2ZGFMTklSSUJNQWNJTzlURzVHclVoQk5yVlE2Y3NJSlhBSzVjUm1NS3pEOTMybHlLVzVjRjRWOE1tYUhLZ2JoTzFMQ3owM2dIcC1hc1pGZGFNeTIzcWNwTEQ5VUxSQkR2RjlQdGxDTlJMWEw3MnlZZm9aZ2U4UWlNMjVzR1lvazNEM3ZPX1hUdVhFelZBd3JMaV9QMEFkTWlfTGNhWkVvVklwcll2bmUzWFlFSUF6TnlyWklvSWQyVkl5cDhuOWQ1ck9ZNlZGX1p1TDQ0NFRfS0JlaUpfekUwSWUyaTh4NEVhYlRibm81VEg5aTNkVGo5TGFPY193MTY1V1REeVNTaGZOekRCaEhxdG1FUWJBWjlXanFVdDQxMDFMckJUcDdlSnRMbFpSem0?oc=5",
-      "org": "新聞資訊",
-      "source": "Google新聞"
-    },
-    {
-      "title": "嘉市水資源回收中心參加第26屆公共工程金質獎選拔 榮獲「公共設施維護管理獎」優等獎 - PChome Online 新聞",
-      "date": "Mon, 07 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWU0yd1ZHQVRybWNPeFVHc2lxOHcwUUVxM1ZvVVNUZGdUTHFkal9CenVwNDRhSk9TUHFtZXBXVnNiWXp4bU81Wl9fLVRKdXNLRzdjSERkNnJsNDdLSUFxT3pNLURVTTVBWnA2d2FEUmd1S3A3QllidWlrSnc0ZlYwN25wVG55SkRER1kwQjBuTkgwbUk?oc=5",
-      "org": "新聞資訊",
-      "source": "Google新聞"
-    },
-    {
-      "title": "嘉市水資源回收中心榮獲第26屆公共工程金質獎 落實智慧管理 - 蕃新聞",
-      "date": "Mon, 07 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzNGlZdHdJSjlBVF9QSlJFc0x4aXBINzBVZkZ1NS1weFpYbG41dlZHN1paZzV0alVuSTMtdGZFdEVabFJjcEl3YmpmSzlETmIyd2c?oc=5",
-      "org": "新聞資訊",
-      "source": "Google新聞"
-    },
-    {
-      "title": "中興嶺調整池工程 奪國家建築金獎公共建設優質獎 - 台灣華報",
-      "date": "Fri, 04 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uYWxkQzAwN3F6RUhyeUFLT056b1VhZjZKSlFhbmJsb3BCU0Jud2Y5T09OVEFwZldkMXo2OEswTGVpNTZ0SFAyUVVhbklUMEJyZ3FOZEswQTVTd3hTbU1LbDFYVG84OV91ekdJ?oc=5",
-      "org": "新聞資訊",
-      "source": "Google新聞"
-    }
-  ],
+  "procurement": [],
   "disease": {
     "dengue": [],
     "enterovirus": [],
     "updated": "2026-12-27"
   },
-  "fire": {
-    "chiayi_datasets": [
-      {
-        "title": "",
-        "date": ""
-      },
-      {
-        "title": "",
-        "date": ""
-      },
-      {
-        "title": "",
-        "date": ""
-      },
-      {
-        "title": "",
-        "date": ""
-      },
-      {
-        "title": "",
-        "date": ""
-      }
-    ]
-  },
+  "fire": {},
   "population": [],
   "bus": [
     {
@@ -246,7 +166,7 @@
       "lat": 23.481634,
       "lng": 120.453745,
       "total": 45,
-      "available": 20,
+      "available": 19,
       "addr": "中山路199號(對面)"
     },
     {
@@ -255,7 +175,7 @@
       "lat": 23.482012,
       "lng": 120.457342,
       "total": 22,
-      "available": 11,
+      "available": 6,
       "addr": "中山路98號(前)"
     },
     {
@@ -264,7 +184,7 @@
       "lat": 23.482663,
       "lng": 120.462988,
       "total": 25,
-      "available": 12,
+      "available": 5,
       "addr": "中山路2號(前)"
     },
     {
@@ -273,7 +193,7 @@
       "lat": 23.478707,
       "lng": 120.462594,
       "total": 38,
-      "available": 11,
+      "available": 2,
       "addr": "啟明路122號(前)"
     },
     {
@@ -282,7 +202,7 @@
       "lat": 23.477031,
       "lng": 120.465573,
       "total": 34,
-      "available": 13,
+      "available": 4,
       "addr": "大雅路二段738號(前)"
     },
     {
@@ -291,7 +211,7 @@
       "lat": 23.4798596,
       "lng": 120.4488291,
       "total": 20,
-      "available": 18,
+      "available": 4,
       "addr": "中山路306號"
     },
     {
@@ -300,7 +220,7 @@
       "lat": 23.47963,
       "lng": 120.44583,
       "total": 20,
-      "available": 7,
+      "available": 4,
       "addr": "中山路386號"
     },
     {
@@ -309,7 +229,7 @@
       "lat": 23.47917,
       "lng": 120.44186,
       "total": 99,
-      "available": 50,
+      "available": 79,
       "addr": "中山路524號"
     },
     {
@@ -318,7 +238,7 @@
       "lat": 23.47877,
       "lng": 120.44089,
       "total": 42,
-      "available": 3,
+      "available": 35,
       "addr": "中山路528號"
     },
     {
@@ -327,7 +247,7 @@
       "lat": 23.47283,
       "lng": 120.44029,
       "total": 5,
-      "available": 3,
+      "available": 4,
       "addr": "垂楊路575號"
     },
     {
@@ -336,7 +256,7 @@
       "lat": 23.47336,
       "lng": 120.44604,
       "total": 14,
-      "available": 4,
+      "available": 7,
       "addr": "垂楊路351號"
     },
     {
@@ -345,7 +265,7 @@
       "lat": 23.4738724,
       "lng": 120.4493073,
       "total": 20,
-      "available": 14,
+      "available": 4,
       "addr": "垂楊路434號"
     },
     {
@@ -354,7 +274,7 @@
       "lat": 23.47918,
       "lng": 120.43182,
       "total": 15,
-      "available": 7,
+      "available": 8,
       "addr": "北港路278號"
     },
     {
@@ -372,7 +292,7 @@
       "lat": 23.48091,
       "lng": 120.43012,
       "total": 20,
-      "available": 8,
+      "available": 2,
       "addr": "北港路312號東側"
     },
     {
@@ -381,7 +301,7 @@
       "lat": 23.48465,
       "lng": 120.43354,
       "total": 14,
-      "available": 3,
+      "available": 4,
       "addr": "友愛興達路口"
     },
     {
@@ -390,7 +310,7 @@
       "lat": 23.48931,
       "lng": 120.4361,
       "total": 15,
-      "available": 4,
+      "available": 5,
       "addr": "自由路298號"
     },
     {
@@ -399,7 +319,7 @@
       "lat": 23.49265,
       "lng": 120.43191,
       "total": 15,
-      "available": 3,
+      "available": 4,
       "addr": "自由路492號"
     },
     {
@@ -408,7 +328,7 @@
       "lat": 23.478941,
       "lng": 120.437805,
       "total": 23,
-      "available": 5,
+      "available": 2,
       "addr": "博愛路二段281號"
     },
     {
@@ -417,10 +337,10 @@
       "lat": 23.47165,
       "lng": 120.43119,
       "total": 15,
-      "available": 10,
+      "available": 7,
       "addr": "博愛路二段461號"
     }
   ],
   "water": [],
-  "fetch_seconds": 85.6
+  "fetch_seconds": 189.3
 }
