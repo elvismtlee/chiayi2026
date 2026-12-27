@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-27T04:02:38.330829",
+  "updated_at": "2026-12-27T12:37:15.562079",
   "news": [
+    {
+      "headline": "集眾人善心歲末寒冬送暖！王美惠市長感謝城隍廟、文財殿關懷弱勢",
+      "source": "嘉義市政府/社會處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963748",
+      "date": "2026/12/27",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "不畏寒暑守護社區26年王美惠市長感謝頂庄里守望相助隊守護嘉園",
+      "source": "嘉義市政府/警察局/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963747",
+      "date": "2026/12/27",
+      "query": "市府新聞"
+    },
     {
       "headline": "中低收入老人生活津貼調高23.5%！12月29日補發6個月差額",
       "source": "嘉義市政府/西區公所",
@@ -68,20 +82,6 @@
       "headline": "從茶香餅乾到樂樂棒球垂楊國小與美國StocktonUniversity師生展開跨文化交流",
       "source": "嘉義市政府/教育處/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963506",
-      "date": "2026/12/23",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "強化城市韌性！嘉義市榮獲災防金鐸獎「卓越規劃團隊」殊榮",
-      "source": "嘉義市政府/建設處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963499",
-      "date": "2026/12/23",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "搭客運遊嘉義行憲紀念日連假省錢聽管樂、逛市集",
-      "source": "嘉義市政府/嘉義市監理站/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963495",
       "date": "2026/12/23",
       "query": "市府新聞"
     }
@@ -203,11 +203,11 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-27T04:00:12.987970",
+    "updated_at": "2026-12-27T12:35:37.760317",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
-    "meetings_count": 0,
+    "meetings_count": 3,
     "councilors": [
       "傅大偉",
       "黃露慧",
@@ -233,7 +233,7 @@
       "李忠曆",
       "王浩"
     ],
-    "question_count": 0
+    "question_count": 8
   },
   "citizen_stats": {},
   "social_posts": [
