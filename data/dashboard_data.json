@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-28T04:30:53.845565",
+  "updated_at": "2026-12-28T15:29:53.548731",
   "news": [
+    {
+      "headline": "【停機維護通知】12/29(二)愛嘉義APP、OpenData平台停機維護",
+      "source": "嘉義市政府/企劃處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963769",
+      "date": "2026/12/28",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "嘉市府攜手金融機構宣導校園反詐趣味Podcast、扭蛋機提升識詐力",
+      "source": "嘉義市政府/警察局/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963784",
+      "date": "2026/12/28",
+      "query": "市府新聞"
+    },
     {
       "headline": "厚植自然碳匯「嘉」底！掌握嘉義市36處碳倉庫",
       "source": "嘉義市政府/嘉義市政府環境保護局/綜合計畫科",
@@ -68,20 +82,6 @@
       "headline": "嘉義市觀光旅宿再開紅盤！住宿業銷售額前10月突破30.78億元提前刷新歷史紀錄",
       "source": "嘉義市政府/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963589",
-      "date": "2026/12/24",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "北社尾保安宮睽違多年舉辦護國祈安清醮黃敏惠市長祈願國泰民安、四境平安",
-      "source": "嘉義市政府/民政處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963588",
-      "date": "2026/12/24",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉義市政府辦理「114年農林漁牧業普查」榮獲特優第一名殊榮",
-      "source": "嘉義市政府/主計處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963574",
       "date": "2026/12/24",
       "query": "市府新聞"
     }
@@ -198,7 +198,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-28T04:29:10.519602",
+    "updated_at": "2026-12-28T15:28:07.226585",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
