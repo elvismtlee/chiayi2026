@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29T01:29:49.416751",
+  "updated_at": "2026-12-29T14:32:45.091730",
   "news": [
+    {
+      "headline": "迎接新年搭公運享優惠元旦連假國道客運最低57折",
+      "source": "嘉義市政府/嘉義市監理站/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963840",
+      "date": "2026/12/29",
+      "query": "市府新聞"
+    },
     {
       "headline": "【停機維護通知】12/29(二)愛嘉義APP、OpenData平台停機維護",
       "source": "嘉義市政府/企劃處",
@@ -76,13 +83,6 @@
       "source": "嘉義市政府/地政處/地用及重劃科",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961403",
       "date": "2026/12/25",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉義市觀光旅宿再開紅盤！住宿業銷售額前10月突破30.78億元提前刷新歷史紀錄",
-      "source": "嘉義市政府/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963589",
-      "date": "2026/12/24",
       "query": "市府新聞"
     }
   ],
@@ -202,7 +202,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-29T01:28:08.434081",
+    "updated_at": "2026-12-29T14:30:59.042052",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
@@ -232,7 +232,7 @@
       "李忠曆",
       "王浩"
     ],
-    "question_count": 8
+    "question_count": 0
   },
   "citizen_stats": {},
   "social_posts": [
