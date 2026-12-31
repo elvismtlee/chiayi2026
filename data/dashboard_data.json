@@ -1,10 +1,31 @@
 {
-  "updated_at": "2026-12-31T04:50:38.055697",
+  "updated_at": "2026-12-31T13:51:25.317896",
   "news": [
     {
       "headline": "嘉義市116年度敬老春節禮金將於春節前發放",
       "source": "嘉義市政府",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964102",
+      "date": "2026/12/31",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "免費公共運輸再延長低碳暢遊嘉義市",
+      "source": "嘉義市政府/交通處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964123",
+      "date": "2026/12/31",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "身心障礙者住宿費用每月加碼補助5,000元嘉市第一階段補助款12月31日起陸續入帳",
+      "source": "嘉義市政府/社會處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964119",
+      "date": "2026/12/31",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "嘉義市5,528萬元敬老春節禮金來了！1月20日起發放現金領取免申請",
+      "source": "嘉義市政府/社會處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964118",
       "date": "2026/12/31",
       "query": "市府新聞"
     },
@@ -62,27 +83,6 @@
       "source": "嘉義市政府/警察局/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963747",
       "date": "2026/12/27",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "中低收入老人生活津貼調高23.5%！12月29日補發6個月差額",
-      "source": "嘉義市政府/西區公所",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963603",
-      "date": "2026/12/26",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉市第12屆里長宣誓就職王美惠市長致贈賀匾攜手深化基層服務",
-      "source": "嘉義市政府/民政處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963658",
-      "date": "2026/12/25",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉義市第12屆市長王美惠宣誓就職接棒市政開創城市發展新篇章",
-      "source": "嘉義市政府/民政處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963655",
-      "date": "2026/12/25",
       "query": "市府新聞"
     }
   ],
@@ -203,7 +203,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-31T04:48:58.637843",
+    "updated_at": "2026-12-31T13:49:44.310615",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
