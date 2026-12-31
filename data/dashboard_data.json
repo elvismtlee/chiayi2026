@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-31T13:51:25.317896",
+  "updated_at": "2026-12-31T23:07:23.191773",
   "news": [
+    {
+      "headline": "迎接2027愛嘉一起嘉義市長王美惠攜手市民迎新年",
+      "source": "嘉義市政府/文化局/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964198",
+      "date": "2027/01/01",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "6天4起因犬貓摔車 嘉市公布遊蕩犬隻通報熱點",
+      "source": "udn",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHS1JFMm1uTkx4UHE1MjlKX1ZYclZvaUhMN0dEVHNPMXFoX096d3BnU1dFWjlXajBUeTUtVjc2TXhJTU55Z0VhalRaNUl6UUhK0gFWQVVfeXFMTllVb1BnQjkzNkZLSW51bFo1bjg2UXZUXzZEVFppYlB6ZDQ2QzhsNGMxMS14aGt4UFVQTVF3dm1jQ0FycHVKZ3F5d1ZDVEFZTnBGX2FmNlE?oc=5",
+      "date": "2027-01-01 00:00",
+      "query": "嘉義市 交通事故"
+    },
     {
       "headline": "嘉義市116年度敬老春節禮金將於春節前發放",
       "source": "嘉義市政府",
@@ -70,29 +84,15 @@
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963758",
       "date": "2026/12/28",
       "query": "市府新聞"
-    },
-    {
-      "headline": "集眾人善心歲末寒冬送暖！王美惠市長感謝城隍廟、文財殿關懷弱勢",
-      "source": "嘉義市政府/社會處/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963748",
-      "date": "2026/12/27",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "不畏寒暑守護社區26年王美惠市長感謝頂庄里守望相助隊守護嘉園",
-      "source": "嘉義市政府/警察局/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963747",
-      "date": "2026/12/27",
-      "query": "市府新聞"
     }
   ],
   "complaint_stats": {
-    "total": 82169,
-    "record_count": 608,
+    "total": 82135,
+    "record_count": 574,
     "category_counts": {
       "公共安全": 41262,
       "交通停車": 7743,
-      "道路路平": 343,
+      "道路路平": 309,
       "環境衛生": 5,
       "行政服務": 6
     },
@@ -107,11 +107,11 @@
         "公有停車場": 38
       },
       "道路路平": {
-        "道路施工": 7,
-        "電信管線": 36,
-        "自來水管線": 31,
-        "市府工程": 5,
-        "電力管線": 92,
+        "自來水管線": 22,
+        "道路施工": 1,
+        "電力管線": 96,
+        "電信管線": 15,
+        "市府工程": 3,
         "橋梁設施": 172
       },
       "環境衛生": {
@@ -128,22 +128,6 @@
       },
       {
         "road": "東區嘉義",
-        "count": 10
-      },
-      {
-        "road": "西區湖內村里健康十二",
-        "count": 4
-      },
-      {
-        "road": "西區福民村里漢口路1",
-        "count": 3
-      },
-      {
-        "road": "西區文化村里垂楊路",
-        "count": 3
-      },
-      {
-        "road": "西區磚窯村里大同路",
         "count": 3
       },
       {
@@ -151,15 +135,31 @@
         "count": 3
       },
       {
-        "road": "西區福民村里漢口路",
+        "road": "西區文化村里國華街1",
+        "count": 3
+      },
+      {
+        "road": "西區福全村里",
         "count": 2
       },
       {
-        "road": "東區圳頭村里林森東路",
+        "road": "東區文雅村里大雅路一",
         "count": 2
       },
       {
-        "road": "西區湖內村里健康九路",
+        "road": "西區湖內村里湖子內路",
+        "count": 2
+      },
+      {
+        "road": "西區國華村里林森西路",
+        "count": 2
+      },
+      {
+        "road": "西區西榮村里民生北路",
+        "count": 2
+      },
+      {
+        "road": "東區中庄村里博愛路一",
         "count": 2
       }
     ],
@@ -174,7 +174,7 @@
       },
       {
         "category": "道路路平",
-        "count": 343
+        "count": 309
       },
       {
         "category": "行政服務",
@@ -197,13 +197,13 @@
       "2022": 3112,
       "2023": 3318,
       "2024": 3270,
-      "2025": 8885,
-      "2026": 6248,
-      "2027": 13,
+      "2025": 8880,
+      "2026": 6222,
+      "2027": 10,
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-31T13:49:44.310615",
+    "updated_at": "2026-12-31T23:05:48.872740",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
