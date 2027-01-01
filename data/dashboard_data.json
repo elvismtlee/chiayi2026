@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:06:57.479980",
+  "updated_at": "2027-01-01T14:26:45.559024",
   "news": [
     {
       "headline": "116年疫苗三大新制上路！輪狀病毒疫苗納公費、新冠接種鬆綁、加強型流感疫苗擴大接種",
@@ -21,6 +21,13 @@
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964198",
       "date": "2027/01/01",
       "query": "市府新聞"
+    },
+    {
+      "headline": "嘉市議會國民黨團發聲籲請黨中央徵召 黃敏惠：嘉義若需要我不會缺席",
+      "source": "自由時報",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uRmxNNTdTTlJRNVVlZ29SX0RXTzBxRFR0a2Z3OEdkcE1pMG1RdFFzbEpxUzllcEh6eVBqUTV5QWxBc3B4X0JWTm5xTHE1U0ZObHRld193RXp1dVlDZi1rbWV6SDVPaWhhalHSAW9BVV95cUxQOGMyVnIwcHJnNUs1T3NhTnR6NHJmZWhYbnJDb0hmVzNCUlRFbEU2RmZKMkN3SHY0TUdGaXl0Y1Q2VDJfR1RXd3V6M21lMUtUYUN0c1YyWC1FbTJTQXc4SVZ5VWJ2T0ZRLWFHX1VKTEU?oc=5",
+      "date": "2027-01-01 15:55",
+      "query": "嘉義市議會 會議"
     },
     {
       "headline": "嘉義市116年度敬老春節禮金將於春節前發放",
@@ -75,13 +82,6 @@
       "headline": "厚植自然碳匯「嘉」底！掌握嘉義市36處碳倉庫",
       "source": "嘉義市政府/嘉義市政府環境保護局/綜合計畫科",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963516",
-      "date": "2026/12/28",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "116年1月1日（星期五）元旦國定假日，嘉義市公有路邊停車格全日停止收費",
-      "source": "嘉義市政府/交通處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963762",
       "date": "2026/12/28",
       "query": "市府新聞"
     }
@@ -203,7 +203,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2027-01-01T05:05:10.975853",
+    "updated_at": "2027-01-01T14:25:06.221981",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
