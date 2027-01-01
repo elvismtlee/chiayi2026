@@ -1,19 +1,26 @@
 {
-  "updated_at": "2026-12-31T23:07:23.191773",
+  "updated_at": "2027-01-01T05:06:57.479980",
   "news": [
+    {
+      "headline": "116年疫苗三大新制上路！輪狀病毒疫苗納公費、新冠接種鬆綁、加強型流感疫苗擴大接種",
+      "source": "嘉義市政府/衛生局/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964256",
+      "date": "2027/01/01",
+      "query": "市府新聞"
+    },
+    {
+      "headline": "嘉義市元旦升旗迎新年！王美惠市長連跑3場典禮宣示推動婚育宅、擴大市民福利",
+      "source": "嘉義市政府/民政處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964254",
+      "date": "2027/01/01",
+      "query": "市府新聞"
+    },
     {
       "headline": "迎接2027愛嘉一起嘉義市長王美惠攜手市民迎新年",
       "source": "嘉義市政府/文化局/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964198",
       "date": "2027/01/01",
       "query": "市府新聞"
-    },
-    {
-      "headline": "6天4起因犬貓摔車 嘉市公布遊蕩犬隻通報熱點",
-      "source": "udn",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHS1JFMm1uTkx4UHE1MjlKX1ZYclZvaUhMN0dEVHNPMXFoX096d3BnU1dFWjlXajBUeTUtVjc2TXhJTU55Z0VhalRaNUl6UUhK0gFWQVVfeXFMTllVb1BnQjkzNkZLSW51bFo1bjg2UXZUXzZEVFppYlB6ZDQ2QzhsNGMxMS14aGt4UFVQTVF3dm1jQ0FycHVKZ3F5d1ZDVEFZTnBGX2FmNlE?oc=5",
-      "date": "2027-01-01 00:00",
-      "query": "嘉義市 交通事故"
     },
     {
       "headline": "嘉義市116年度敬老春節禮金將於春節前發放",
@@ -75,13 +82,6 @@
       "headline": "116年1月1日（星期五）元旦國定假日，嘉義市公有路邊停車格全日停止收費",
       "source": "嘉義市政府/交通處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963762",
-      "date": "2026/12/28",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "供身障者使用車輛免稅條件放寬！越早申請越早免稅",
-      "source": "嘉義市政府/財政稅務局",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963758",
       "date": "2026/12/28",
       "query": "市府新聞"
     }
@@ -203,7 +203,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2026-12-31T23:05:48.872740",
+    "updated_at": "2027-01-01T05:05:10.975853",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
