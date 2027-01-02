@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-02T04:41:29.521089",
+  "updated_at": "2027-01-02T13:01:31.157144",
   "news": [
+    {
+      "headline": "王美惠市長陪同賴總統赴九華山地藏庵、保元殿參香感謝廟宇護佑地方、熱心公益",
+      "source": "嘉義市政府/民政處/觀光新聞處",
+      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964280",
+      "date": "2027/01/02",
+      "query": "市府新聞"
+    },
     {
       "headline": "邁向遺囑自由,民法繼承編刪除「兄弟姊妹特留分」",
       "source": "嘉義市政府/西區公所",
@@ -28,6 +35,20 @@
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964198",
       "date": "2027/01/01",
       "query": "市府新聞"
+    },
+    {
+      "headline": "嘉義垃圾車左轉撞機車 騎士連人帶車捲車底驚險畫面曝光",
+      "source": "LIFE 生活網",
+      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNZVNyR0E2ekFrUmVKT0ZKaUtqalZfZjkzYlBORXNjVndaMWVlYk1ncVJBUDhfSGNwNndXRkRmMVR0QlNISmlVM25kQlhmcE51blV0dVMweVc0NXB2YXN1dmIyNEhSb0t5bWs1cklSUlNrLVpvLWstbTZ3aEtOSGNvZTdaZ28wT3hKcEt6UE81b3RtNVFKVXlrbTRvMUI5OUpyYnRHZjhDYi0tSXFQOGgyVENxS1ZjX1J2MncyVENDWUplMW9ibW5rSE1aZ3FXYVlPQ2JPWl9fQ0lydHotb2RHempOQWE3a00tc2ZSc01JNXZzRTlqdDhtaFNucWJuYXhjNFpVVGxzQWFnTzM1WG5hcFNDN0lxVzRaalktdmppcy1jNzdsREdhRFc0Yk1iczBmQXlTbElyQVp0bE5oR2FGcm5oZlU3dzNMSjRHWUdvWjlLRG1HT1RlVVpaakdXNW1TLVpjekJMRDg0WUw0YlNZenRUM1Y?oc=5",
+      "date": "2027-01-02 16:54",
+      "query": "嘉義市 交通事故"
+    },
+    {
+      "headline": "嘉義路口車禍！機車倒地捲進垃圾車底　趴地搶救畫面曝",
+      "source": "ETtoday新聞雲",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwSDI4dGZ6bkZMYUx2Z1poZ2pJUGVyY2V0b0VETl9tWjhIYmRIamlwM0N2MjVqTktTS2tVQ2Uwa2lEdlN0c1dacENpc3hIdFlWRFZUZXhuY1RVMEs5NkHSAUtBVV95cUxQQlM0aGhBV0FOeTdXNmRjVTBoZjJrb2RyVlc0Z05aLTBqazlMd0FnZDlGNzVTUFZ6M01fcG90MHFJWS1BUm9OdkxWM0U?oc=5",
+      "date": "2027-01-02 15:35",
+      "query": "嘉義市 交通事故"
     },
     {
       "headline": "嘉市議會國民黨團發聲籲請黨中央徵召 黃敏惠：嘉義若需要我不會缺席",
@@ -62,27 +83,6 @@
       "source": "嘉義市政府/社會處/觀光新聞處",
       "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964118",
       "date": "2026/12/31",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "住宅裝修要注意！空污費依法申報，施工防塵不馬虎",
-      "source": "嘉義市政府/環境保護局",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=964082",
-      "date": "2026/12/31",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "迎接新年搭公運享優惠元旦連假國道客運最低57折",
-      "source": "嘉義市政府/嘉義市監理站/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963840",
-      "date": "2026/12/29",
-      "query": "市府新聞"
-    },
-    {
-      "headline": "嘉市府攜手金融機構宣導校園反詐趣味Podcast、扭蛋機提升識詐力",
-      "source": "嘉義市政府/警察局/觀光新聞處",
-      "link": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963784",
-      "date": "2026/12/28",
       "query": "市府新聞"
     }
   ],
@@ -199,7 +199,7 @@
       "2012": 1,
       "2013": 1
     },
-    "updated_at": "2027-01-02T04:39:11.754180",
+    "updated_at": "2027-01-02T12:59:05.936212",
     "source": "data.chiayi.gov.tw"
   },
   "council": {
